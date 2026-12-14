@@ -71,12 +71,12 @@
         <span>2027年9月冰島14天自駕・港台4人會合團</span>
       </div>
       <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
-        <a data-flight="google-hkg" href="https://www.google.com/travel/flights?q=Flights+from+HKG+to+KEF+on+2027-09-04+returning+2027-09-17&curr=HKD&hl=zh-TW" target="_blank" rel="noopener noreferrer"
+        <a data-flight="google-hkg" href="https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTA0agcIARIDSEtHcgcIARIDS0VGGh4SCjIwMjctMDktMTdqBwgBEgNLRUZyBwgBEgNIS0dAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=HKD" target="_blank" rel="noopener noreferrer"
            class="bg-white/10 hover:bg-white/25 transition px-2.5 py-1 rounded-full flex items-center gap-1.5">
           <i class="fa-solid fa-plane text-sky-400"></i>
           <span>HKG 機票搜尋</span>
         </a>
-        <a data-flight="google-tpe" href="https://www.google.com/travel/flights?q=Flights+from+TPE+to+KEF+on+2027-09-04+returning+2027-09-17&curr=TWD&hl=zh-TW" target="_blank" rel="noopener noreferrer"
+        <a data-flight="google-tpe" href="https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTA0agcIARIDVFBFcgcIARIDS0VGGh4SCjIwMjctMDktMTdqBwgBEgNLRUZyBwgBEgNUUEVAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=TWD" target="_blank" rel="noopener noreferrer"
            class="bg-white/10 hover:bg-white/25 transition px-2.5 py-1 rounded-full flex items-center gap-1.5">
           <i class="fa-solid fa-plane text-emerald-400"></i>
           <span>TPE 機票搜尋</span>
@@ -503,12 +503,12 @@
 
             <!-- Verified Clean Flight Links -->
             <div class="flex flex-wrap items-center gap-2.5 pt-1">
-              <a data-flight="google-hkg" href="https://www.google.com/travel/flights?q=Flights+from+HKG+to+KEF+on+2027-09-04+returning+2027-09-17&curr=HKD&hl=zh-TW" target="_blank" rel="noopener noreferrer"
+              <a data-flight="google-hkg" href="https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTA0agcIARIDSEtHcgcIARIDS0VGGh4SCjIwMjctMDktMTdqBwgBEgNLRUZyBwgBEgNIS0dAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=HKD" target="_blank" rel="noopener noreferrer"
                  class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-nordic-navy hover:bg-slate-800 text-white text-xs font-bold transition shadow-sm">
                 <i class="fa-solid fa-plane-departure text-sky-300"></i>
                 <span>Google Flights 香港 (HKG → KEF)</span>
               </a>
-              <a data-flight="google-tpe" href="https://www.google.com/travel/flights?q=Flights+from+TPE+to+KEF+on+2027-09-04+returning+2027-09-17&curr=TWD&hl=zh-TW" target="_blank" rel="noopener noreferrer"
+              <a data-flight="google-tpe" href="https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTA0agcIARIDVFBFcgcIARIDS0VGGh4SCjIwMjctMDktMTdqBwgBEgNLRUZyBwgBEgNUUEVAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=TWD" target="_blank" rel="noopener noreferrer"
                  class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-nordic-teal hover:bg-sky-700 text-white text-xs font-bold transition shadow-sm">
                 <i class="fa-solid fa-plane-departure text-white"></i>
                 <span>Google Flights 台灣 (TPE → KEF)</span>
@@ -1312,6 +1312,8 @@
       const flightSlots = {
         'slot-1': {
           shortDate: '9/4–9/17', depart: '2027-09-04', ret: '2027-09-17',
+          googleHkg: 'https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTA0agcIARIDSEtHcgcIARIDS0VGGh4SCjIwMjctMDktMTdqBwgBEgNLRUZyBwgBEgNIS0dAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=HKD',
+          googleTpe: 'https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTA0agcIARIDVFBFcgcIARIDS0VGGh4SCjIwMjctMDktMTdqBwgBEgNLRUZyBwgBEgNUUEVAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=TWD',
           dateParam: '2027-09-04 to 2027-09-17 (1 Stop)',
           title: '目前選定：檔期 ① 2027/9/4 (六) – 9/17 (五)｜14天13夜（9月初黃金窗口）',
           note: '白晝約 13–14 小時，內陸高地 F208 仍開放，且已進入極光季，兼顧行程完整度與天氣穩定度。',
@@ -1320,6 +1322,8 @@
         },
         'slot-2': {
           shortDate: '9/11–9/24', depart: '2027-09-11', ret: '2027-09-24',
+          googleHkg: 'https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTExagcIARIDSEtHcgcIARIDS0VGGh4SCjIwMjctMDktMjRqBwgBEgNLRUZyBwgBEgNIS0dAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=HKD',
+          googleTpe: 'https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTExagcIARIDVFBFcgcIARIDS0VGGh4SCjIwMjctMDktMjRqBwgBEgNLRUZyBwgBEgNUUEVAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=TWD',
           dateParam: '2027-09-11 to 2027-09-24 (1 Stop)',
           title: '目前選定：檔期 ② 2027/9/11 (六) – 9/24 (五)｜14天13夜（9月中旬檔期）',
           note: '黑夜時間更長、極光爆發機率更高，但 9 月中後高地 F-Road 有機會因早雪臨時封路。',
@@ -1328,6 +1332,8 @@
         },
         'slot-3': {
           shortDate: '9/18–10/1', depart: '2027-09-18', ret: '2027-10-01',
+          googleHkg: 'https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTE4agcIARIDSEtHcgcIARIDS0VGGh4SCjIwMjctMTAtMDFqBwgBEgNLRUZyBwgBEgNIS0dAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=HKD',
+          googleTpe: 'https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTE4agcIARIDVFBFcgcIARIDS0VGGh4SCjIwMjctMTAtMDFqBwgBEgNLRUZyBwgBEgNUUEVAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=TWD',
           dateParam: '2027-09-18 to 2027-10-01 (1 Stop)',
           title: '目前選定：檔期 ③ 2027/9/18 (六) – 10/1 (五)｜14天13夜（9月底全月最平）',
           note: '⚠️ 港台機票皆為全月最低，且秋分前後極光最強！但 9 月底內陸高地 F-Road 通常已封閉，Day 4 建議改走南岸備案。',
@@ -1696,13 +1702,11 @@
       }
       function skyDate(iso) { return iso.slice(2).replace(/-/g, ''); }
       function updateDatedLinks(slot) {
-        const g = (from, curr) => 'https://www.google.com/travel/flights?q=' +
-          encodeURIComponent('Flights from ' + from + ' to KEF on ' + slot.depart + ' returning ' + slot.ret) +
-          '&curr=' + curr + '&hl=zh-TW';
+        // Google q= natural-language search is ignored under hl=zh-TW; use tfs= links instead.
         const sky = (host, from) => 'https://www.' + host + '/transport/flights/' + from + '/kef/' +
           skyDate(slot.depart) + '/' + skyDate(slot.ret) + '/?adultsv2=1&cabinclass=economy&rtn=1';
-        document.querySelectorAll('[data-flight="google-hkg"]').forEach(a => a.href = g('HKG', 'HKD'));
-        document.querySelectorAll('[data-flight="google-tpe"]').forEach(a => a.href = g('TPE', 'TWD'));
+        document.querySelectorAll('[data-flight="google-hkg"]').forEach(a => a.href = slot.googleHkg);
+        document.querySelectorAll('[data-flight="google-tpe"]').forEach(a => a.href = slot.googleTpe);
         document.querySelectorAll('[data-flight="sky-hkg"]').forEach(a => a.href = sky('skyscanner.com.hk', 'hkg'));
         document.querySelectorAll('[data-flight="sky-tpe"]').forEach(a => a.href = sky('skyscanner.com.tw', 'tpe'));
         document.querySelectorAll('[data-stay]').forEach(a => {
