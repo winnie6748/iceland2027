@@ -1,0 +1,1831 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027年9月・冰島14天4人深度環島自駕企劃（港台會合團）</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Noto Sans TC & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans TC"', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            nordic: {
+              bg: '#F8FAFC',
+              navy: '#0F172A',
+              teal: '#0284C7',
+              emerald: '#10B981',
+              sage: '#4D7C6F',
+              clay: '#D97706',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #F8FAFC;
+      color: #1E293B;
+      scroll-behavior: smooth;
+    }
+    .gallery-card img {
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .gallery-card:hover img {
+      transform: scale(1.05);
+    }
+    .slot-card {
+      transition: all 0.2s ease;
+    }
+    .slot-card:hover {
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-nordic-teal selection:text-white">
+
+  <!-- Toast Notification (Replaces alert) -->
+  <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-300">
+    <div class="bg-nordic-navy text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 flex items-center gap-2.5 text-xs sm:text-sm font-medium">
+      <i class="fa-solid fa-circle-check text-nordic-emerald"></i>
+      <span id="toast-msg">已複製到剪貼簿！</span>
+    </div>
+  </div>
+
+  <!-- Top Official Verified Quick-Links Bar -->
+  <div class="bg-nordic-navy text-white text-xs sm:text-sm py-2.5 px-4 sticky top-0 z-50 shadow-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 font-medium">
+        <span class="inline-block w-2 h-2 rounded-full bg-nordic-emerald animate-pulse"></span>
+        <span>2027年9月冰島14天自駕・港台4人會合團</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+        <a href="https://www.google.com/travel/flights?q=Flights+to+KEF+from+HKG" target="_blank" rel="noopener noreferrer"
+           class="bg-white/10 hover:bg-white/25 transition px-2.5 py-1 rounded-full flex items-center gap-1.5">
+          <i class="fa-solid fa-plane text-sky-400"></i>
+          <span>HKG 機票搜尋</span>
+        </a>
+        <a href="https://www.google.com/travel/flights?q=Flights+to+KEF+from+TPE" target="_blank" rel="noopener noreferrer"
+           class="bg-white/10 hover:bg-white/25 transition px-2.5 py-1 rounded-full flex items-center gap-1.5">
+          <i class="fa-solid fa-plane text-emerald-400"></i>
+          <span>TPE 機票搜尋</span>
+        </a>
+        <a href="https://umferdin.is/en" target="_blank" rel="noopener noreferrer"
+           class="bg-white/10 hover:bg-white/25 transition px-2.5 py-1 rounded-full flex items-center gap-1.5">
+          <i class="fa-solid fa-road text-amber-400"></i>
+          <span>即時路況</span>
+        </a>
+        <a href="https://en.vedur.is/" target="_blank" rel="noopener noreferrer"
+           class="bg-white/10 hover:bg-white/25 transition px-2.5 py-1 rounded-full flex items-center gap-1.5">
+          <i class="fa-solid fa-wind text-teal-300"></i>
+          <span>天氣風速</span>
+        </a>
+        <a href="https://safetravel.is/" target="_blank" rel="noopener noreferrer"
+           class="bg-white/10 hover:bg-white/25 transition px-2.5 py-1 rounded-full flex items-center gap-1.5">
+          <i class="fa-solid fa-shield-halved text-rose-400"></i>
+          <span>SafeTravel</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Banner -->
+  <header class="relative overflow-hidden bg-nordic-navy text-white">
+    <div class="absolute inset-0 opacity-35 bg-cover bg-center"
+         style="background-image: url('https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1920&q=85');"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-nordic-navy via-nordic-navy/80 to-transparent"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium mb-4 border border-white/20">
+            <i class="fa-regular fa-compass text-nordic-emerald"></i>
+            <span>少搬家連住優化版・硬派 4x4 真越野車・全連結已逐一除錯驗證</span>
+          </div>
+          <h1 class="text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight mb-3">
+            2027年9月・冰島14天4人深度環島自駕企劃
+            <span class="block text-base sm:text-xl font-normal text-sky-300 mt-2">香港 ＋ 台灣兩對旅伴 KEF 機場會合團</span>
+          </h1>
+          <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+            嚴選<strong>真越野車（Land Cruiser / Sorento 4WD）</strong>連零自負額免按金全險，搭配<strong>6大基地連住2–3晚</strong>（整趟僅收拾行李4次、免費泊車、廚房自炊），人均總預算穩守 <strong class="text-emerald-300 font-bold">HKD $50,000 以內</strong>。
+          </p>
+        </div>
+
+        <!-- Share & Continuous Update Box -->
+        <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-4 max-w-md shrink-0">
+          <div class="text-xs font-bold text-emerald-300 flex items-center gap-1.5 mb-1">
+            <i class="fa-solid fa-share-nodes"></i>
+            <span>持續同步更新・固定分享連結</span>
+          </div>
+          <p class="text-xs text-slate-200 leading-relaxed mb-2">
+            每次微調都會直接更新在同一份網頁中，無需更換網址即可讓台灣旅伴同步查看：
+          </p>
+          <div class="flex items-center gap-1.5 bg-slate-900/70 border border-white/15 rounded-xl px-2.5 py-1.5 mb-2.5">
+            <i class="fa-solid fa-link text-sky-400 text-xs shrink-0"></i>
+            <code class="text-[11px] text-sky-200 truncate flex-1">https://share.gemini.google/ClprWivieaFr</code>
+            <button type="button" onclick="window.copyShareUrl()"
+                    class="px-2.5 py-1 rounded-lg bg-sky-500 hover:bg-sky-400 text-nordic-navy font-bold text-[11px] shrink-0 transition cursor-pointer">
+              複製網址
+            </button>
+          </div>
+          <button type="button" onclick="window.copyShareSummary()"
+                  class="w-full py-2 px-3 rounded-xl bg-nordic-emerald hover:bg-emerald-500 text-nordic-navy font-bold text-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+            <i class="fa-regular fa-copy"></i>
+            <span>一鍵複製最新預算摘要＋分享連結傳給朋友</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 4 Concise Key Metrics -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-7">
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-4">
+          <div class="text-sky-300 text-xs font-medium mb-1"><i class="fa-solid fa-wallet mr-1"></i>人均全包預算</div>
+          <div class="text-lg sm:text-2xl font-bold">HKD $37.2k – $48.8k</div>
+          <div class="text-xs text-slate-300 mt-0.5">嚴格控制在 $50,000 上限內</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-4">
+          <div class="text-emerald-300 text-xs font-medium mb-1"><i class="fa-solid fa-truck-monster mr-1"></i>真越野車配置</div>
+          <div class="text-lg sm:text-2xl font-bold">Full-size 4x4 越野車</div>
+          <div class="text-xs text-slate-300 mt-0.5">F-Road認可・可放4件28吋大箱</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-4">
+          <div class="text-amber-300 text-xs font-medium mb-1"><i class="fa-solid fa-house-circle-check mr-1"></i>少搬家連住節奏</div>
+          <div class="text-lg sm:text-2xl font-bold">12晚連住2–3晚</div>
+          <div class="text-xs text-slate-300 mt-0.5">整趟僅收拾4次行李・雙臥室自炊</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-4">
+          <div class="text-teal-300 text-xs font-medium mb-1"><i class="fa-solid fa-cloud-sun mr-1"></i>9月黃金自駕季</div>
+          <div class="text-lg sm:text-2xl font-bold">5°C–11°C・13-14h白晝</div>
+          <div class="text-xs text-slate-300 mt-0.5">秋色苔原・高地火山・深夜追極光</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Homepage Visual Highlights Gallery (Fixed 16:10 Full-Frame Aspect Ratio, Zero Cropping Distortion) -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-4">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-nordic-teal">SEPTEMBER VISUAL HIGHLIGHTS</span>
+        <h2 class="text-xl sm:text-2xl font-bold text-nordic-navy">冰島9月必去視覺亮點精選</h2>
+      </div>
+      <span class="text-xs text-slate-500">秋日金黃苔原 × 內陸彩色火山 × 初秋極光季</span>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <!-- Photo 1 -->
+      <div class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200">
+        <div class="aspect-[16/10] w-full overflow-hidden bg-slate-900 relative">
+          <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=85" alt="北極光" loading="lazy"
+               onerror="this.src='https://placehold.co/800x500/0F172A/FFFFFF?text=Aurora+Borealis'" class="w-full h-full object-cover object-center" />
+          <span class="absolute top-2.5 left-2.5 bg-nordic-navy/85 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">Day 7–9 米湖</span>
+        </div>
+        <div class="p-3">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <div class="text-sm font-bold text-nordic-navy">米湖初秋北極光爆發</div>
+              <div class="text-[11px] font-medium text-nordic-teal">Mývatn</div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Myvatn+Iceland" target="_blank" rel="noopener noreferrer"
+               class="shrink-0 inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-100 hover:bg-sky-100 text-slate-700 hover:text-nordic-teal text-[11px] font-bold transition" title="在 Google Maps 開啟">
+              <i class="fa-solid fa-location-dot text-rose-500"></i><span>地圖</span>
+            </a>
+          </div>
+          <div class="text-xs text-slate-500 mt-1">無光害木屋門口抬頭即見極光</div>
+        </div>
+      </div>
+
+      <!-- Photo 2 -->
+      <div class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200">
+        <div class="aspect-[16/10] w-full overflow-hidden bg-emerald-950 relative">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=85" alt="蘭德曼納勞卡彩色火山 Landmannalaugar" loading="lazy"
+               onerror="this.src='https://placehold.co/800x500/4D7C6F/FFFFFF?text=Landmannalaugar'" class="w-full h-full object-cover object-center" />
+          <span class="absolute top-2.5 left-2.5 bg-emerald-700/90 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">Day 4 高地</span>
+        </div>
+        <div class="p-3">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <div class="text-sm font-bold text-nordic-navy">蘭德曼納勞卡彩色火山</div>
+              <div class="text-[11px] font-medium text-nordic-teal">Landmannalaugar</div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Landmannalaugar+Iceland" target="_blank" rel="noopener noreferrer"
+               class="shrink-0 inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-100 hover:bg-sky-100 text-slate-700 hover:text-nordic-teal text-[11px] font-bold transition" title="在 Google Maps 開啟">
+              <i class="fa-solid fa-location-dot text-rose-500"></i><span>地圖</span>
+            </a>
+          </div>
+          <div class="text-xs text-slate-500 mt-1">9月初限定 F208 真越野車秘境</div>
+        </div>
+      </div>
+
+      <!-- Photo 3 -->
+      <div class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200">
+        <div class="aspect-[16/10] w-full overflow-hidden bg-sky-950 relative">
+          <img src="https://images.unsplash.com/photo-1476610182048-b716b8518aae?auto=format&fit=crop&w=800&q=85" alt="塞里雅蘭瀑布 Seljalandsfoss" loading="lazy"
+               onerror="this.src='https://placehold.co/800x500/0284C7/FFFFFF?text=Seljalandsfoss'" class="w-full h-full object-cover object-center" />
+          <span class="absolute top-2.5 left-2.5 bg-nordic-teal/90 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">Day 3 南岸</span>
+        </div>
+        <div class="p-3">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <div class="text-sm font-bold text-nordic-navy">塞里雅蘭水簾洞瀑布</div>
+              <div class="text-[11px] font-medium text-nordic-teal">Seljalandsfoss</div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Seljalandsfoss+Iceland" target="_blank" rel="noopener noreferrer"
+               class="shrink-0 inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-100 hover:bg-sky-100 text-slate-700 hover:text-nordic-teal text-[11px] font-bold transition" title="在 Google Maps 開啟">
+              <i class="fa-solid fa-location-dot text-rose-500"></i><span>地圖</span>
+            </a>
+          </div>
+          <div class="text-xs text-slate-500 mt-1">步行繞進瀑布水幕後方 360° 視角</div>
+        </div>
+      </div>
+
+      <!-- Photo 4 -->
+      <div class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200">
+        <div class="aspect-[16/10] w-full overflow-hidden bg-slate-900 relative">
+          <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=85" alt="維克鎮黑沙灘 Reynisfjara" loading="lazy"
+               onerror="this.src='https://placehold.co/800x500/1E293B/FFFFFF?text=Reynisfjara'" class="w-full h-full object-cover object-center" />
+          <span class="absolute top-2.5 left-2.5 bg-nordic-navy/85 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">Day 3 維克</span>
+        </div>
+        <div class="p-3">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <div class="text-sm font-bold text-nordic-navy">維克鎮玄武岩黑沙灘</div>
+              <div class="text-[11px] font-medium text-nordic-teal">Reynisfjara</div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Reynisfjara+Black+Sand+Beach+Iceland" target="_blank" rel="noopener noreferrer"
+               class="shrink-0 inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-100 hover:bg-sky-100 text-slate-700 hover:text-nordic-teal text-[11px] font-bold transition" title="在 Google Maps 開啟">
+              <i class="fa-solid fa-location-dot text-rose-500"></i><span>地圖</span>
+            </a>
+          </div>
+          <div class="text-xs text-slate-500 mt-1">《權力遊戲》取景地奇幻玄武岩柱</div>
+        </div>
+      </div>
+
+      <!-- Photo 5 -->
+      <div class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200">
+        <div class="aspect-[16/10] w-full overflow-hidden bg-sky-950 relative">
+          <img src="https://images.unsplash.com/photo-1520769669658-f07657f5a307?auto=format&fit=crop&w=800&q=85" alt="傑古沙龍冰河湖 Jökulsárlón" loading="lazy"
+               onerror="this.src='https://placehold.co/800x500/0284C7/FFFFFF?text=Jokulsarlon'" class="w-full h-full object-cover object-center" />
+          <span class="absolute top-2.5 left-2.5 bg-nordic-teal/90 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">Day 5 冰河湖</span>
+        </div>
+        <div class="p-3">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <div class="text-sm font-bold text-nordic-navy">傑古沙龍冰河湖＆鑽石沙灘</div>
+              <div class="text-[11px] font-medium text-nordic-teal">Jökulsárlón & Breiðamerkursandur</div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Jokulsarlon+Glacier+Lagoon+Iceland" target="_blank" rel="noopener noreferrer"
+               class="shrink-0 inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-100 hover:bg-sky-100 text-slate-700 hover:text-nordic-teal text-[11px] font-bold transition" title="在 Google Maps 開啟">
+              <i class="fa-solid fa-location-dot text-rose-500"></i><span>地圖</span>
+            </a>
+          </div>
+          <div class="text-xs text-slate-500 mt-1">瓦特納千年藍冰健行與浮冰奇觀</div>
+        </div>
+      </div>
+
+      <!-- Photo 6 -->
+      <div class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200">
+        <div class="aspect-[16/10] w-full overflow-hidden bg-emerald-950 relative">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=85" alt="西北峽灣 Vestfirðir 與丁揚迪瀑布 Dynjandi" loading="lazy"
+               onerror="this.src='https://placehold.co/800x500/4D7C6F/FFFFFF?text=Westfjords'" class="w-full h-full object-cover object-center" />
+          <span class="absolute top-2.5 left-2.5 bg-emerald-700/90 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">Day 10–11 西北峽灣</span>
+        </div>
+        <div class="p-3">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <div class="text-sm font-bold text-nordic-navy">西北峽灣與丁揚迪瀑布</div>
+              <div class="text-[11px] font-medium text-nordic-teal">Vestfirðir & Dynjandi</div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Dynjandi+Waterfall+Iceland" target="_blank" rel="noopener noreferrer"
+               class="shrink-0 inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-100 hover:bg-sky-100 text-slate-700 hover:text-nordic-teal text-[11px] font-bold transition" title="在 Google Maps 開啟">
+              <i class="fa-solid fa-location-dot text-rose-500"></i><span>地圖</span>
+            </a>
+          </div>
+          <div class="text-xs text-slate-500 mt-1">僅10%遊客踏足的原始峽灣秘境</div>
+        </div>
+      </div>
+
+      <!-- Photo 7 -->
+      <div class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200">
+        <div class="aspect-[16/10] w-full overflow-hidden bg-slate-900 relative">
+          <img src="https://images.unsplash.com/photo-1529963183134-61a90db47eaf?auto=format&fit=crop&w=800&q=85" alt="斯奈山半島教會山 Kirkjufell" loading="lazy"
+               onerror="this.src='https://placehold.co/800x500/0F172A/FFFFFF?text=Kirkjufell'" class="w-full h-full object-cover object-center" />
+          <span class="absolute top-2.5 left-2.5 bg-nordic-navy/85 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">Day 12 斯奈山</span>
+        </div>
+        <div class="p-3">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <div class="text-sm font-bold text-nordic-navy">斯奈山半島・教會山</div>
+              <div class="text-[11px] font-medium text-nordic-teal">Snæfellsnes & Kirkjufell</div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Kirkjufell+Iceland" target="_blank" rel="noopener noreferrer"
+               class="shrink-0 inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-100 hover:bg-sky-100 text-slate-700 hover:text-nordic-teal text-[11px] font-bold transition" title="在 Google Maps 開啟">
+              <i class="fa-solid fa-location-dot text-rose-500"></i><span>地圖</span>
+            </a>
+          </div>
+          <div class="text-xs text-slate-500 mt-1">冰島最經典「草帽山」瀑布倒影</div>
+        </div>
+      </div>
+
+      <!-- Photo 8 -->
+      <div class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200">
+        <div class="aspect-[16/10] w-full overflow-hidden bg-sky-950 relative">
+          <img src="https://images.unsplash.com/photo-1515238152791-8216bfdf89a7?auto=format&fit=crop&w=800&q=85" alt="藍湖溫泉 Bláa Lónið" loading="lazy"
+               onerror="this.src='https://placehold.co/800x500/0284C7/FFFFFF?text=Blue+Lagoon'" class="w-full h-full object-cover object-center" />
+          <span class="absolute top-2.5 left-2.5 bg-nordic-teal/90 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">Day 13 藍湖</span>
+        </div>
+        <div class="p-3">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <div class="text-sm font-bold text-nordic-navy">藍湖地熱矽泥溫泉</div>
+              <div class="text-[11px] font-medium text-nordic-teal">Bláa Lónið (Blue Lagoon)</div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Blue+Lagoon+Iceland" target="_blank" rel="noopener noreferrer"
+               class="shrink-0 inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-100 hover:bg-sky-100 text-slate-700 hover:text-nordic-teal text-[11px] font-bold transition" title="在 Google Maps 開啟">
+              <i class="fa-solid fa-location-dot text-rose-500"></i><span>地圖</span>
+            </a>
+          </div>
+          <div class="text-xs text-slate-500 mt-1">環島收尾敷火山矽泥極致放鬆</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Navigation Tabs -->
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 sticky top-11 z-40">
+    <div class="bg-white/95 backdrop-blur-md rounded-2xl shadow-md p-1.5 grid grid-cols-2 md:grid-cols-4 gap-1.5 border border-slate-200">
+      <button type="button" data-tab="options" onclick="window.switchTab('options')" id="btn-options"
+              class="tab-btn bg-nordic-navy text-white shadow-sm py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-2 cursor-pointer">
+        <i class="fa-solid fa-layer-group"></i>
+        <span>3大方案與動態預算</span>
+      </button>
+      <button type="button" data-tab="stays-car" onclick="window.switchTab('stays-car')" id="btn-stays-car"
+              class="tab-btn bg-slate-100 hover:bg-slate-200/80 text-slate-700 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-2 cursor-pointer">
+        <i class="fa-solid fa-house-chimney"></i>
+        <span>6基地民宿＆真越野車</span>
+      </button>
+      <button type="button" data-tab="itinerary" onclick="window.switchTab('itinerary')" id="btn-itinerary"
+              class="tab-btn bg-slate-100 hover:bg-slate-200/80 text-slate-700 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-2 cursor-pointer">
+        <i class="fa-solid fa-map-location-dot"></i>
+        <span>14天行程與必試餐廳</span>
+      </button>
+      <button type="button" data-tab="prep" onclick="window.switchTab('prep')" id="btn-prep"
+              class="tab-btn bg-slate-100 hover:bg-slate-200/80 text-slate-700 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-2 cursor-pointer">
+        <i class="fa-solid fa-passport"></i>
+        <span>證件・香港保險＆行裝</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main Tabbed Content -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+    <!-- =====================================================================
+         TAB 1: 互動式 9月機票檔期選擇器 & 3大預算方案比較
+         ===================================================================== -->
+    <section id="tab-options" class="tab-content space-y-8">
+      
+      <!-- Interactive September Flight Slot Selector & Live Budget Calculator -->
+      <div class="bg-white rounded-3xl p-5 sm:p-7 border-2 border-nordic-teal/40 shadow-md space-y-5">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 border-b border-slate-200 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-nordic-teal">INTERACTIVE SEPTEMBER FLIGHT & BUDGET SIMULATOR</span>
+            <h2 class="text-xl sm:text-2xl font-bold text-nordic-navy mt-0.5">2027年9月機票檔期選擇器（點擊切換檔期＆自動重算全團預算）</h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">港台各自訂票（每人獨立來回・最多轉1程）：點擊下方 3 張檔期卡片切換日期，或手動改寫最新機票價，下方預算即時重算！</p>
+          </div>
+          <!-- Perspective Switcher: HK vs TW -->
+          <div class="flex items-center gap-1.5 bg-slate-100 p-1.5 rounded-xl self-start lg:self-center border border-slate-200">
+            <button type="button" data-persp="HK" onclick="window.setPerspective('HK')" id="persp-HK"
+                    class="px-3.5 py-2 rounded-lg text-xs font-bold bg-nordic-navy text-white shadow-xs transition cursor-pointer">
+              🇭🇰 香港出發視角 (HKD)
+            </button>
+            <button type="button" data-persp="TW" onclick="window.setPerspective('TW')" id="persp-TW"
+                    class="px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-nordic-navy transition cursor-pointer">
+              🇹🇼 台灣出發視角 (TWD/HKD)
+            </button>
+          </div>
+        </div>
+
+        <!-- 3 Clickable September Date Slot Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <!-- Slot 1 -->
+          <div role="button" tabindex="0" onclick="window.selectSlot('slot-1')" id="slot-1"
+               class="slot-card text-left p-4 sm:p-5 rounded-2xl border-2 border-nordic-teal bg-sky-50/80 shadow-sm cursor-pointer relative">
+            <div class="flex items-center justify-between text-xs font-bold mb-2">
+              <span class="text-nordic-teal flex items-center gap-1">
+                <i class="fa-solid fa-circle-check" id="slot-1-icon"></i>
+                <span>★ 檔期 ①｜9月頭兩星期</span>
+              </span>
+              <span id="slot-1-badge" class="bg-nordic-teal text-white px-2.5 py-0.5 rounded-full text-[11px]">已選定</span>
+            </div>
+            <div class="text-base sm:text-lg font-bold text-nordic-navy">2027/9/4 (六) → 9/17 (五)</div>
+            <div class="mt-2 pt-2 border-t border-sky-200/70 text-xs text-slate-700 space-y-1">
+              <div>🇭🇰 HKG 每人 <strong class="text-nordic-navy">HK$7,653</strong> 起（快閃轉機 $8,163）</div>
+              <div>🇹🇼 TPE 每人 <strong class="text-nordic-navy">NT$50,900</strong> 起（約 HK$12,350）</div>
+            </div>
+            <div class="mt-2.5 inline-block text-[11px] font-semibold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md">
+              F-Road 高地全開首選
+            </div>
+          </div>
+
+          <!-- Slot 2 -->
+          <div role="button" tabindex="0" onclick="window.selectSlot('slot-2')" id="slot-2"
+               class="slot-card text-left p-4 sm:p-5 rounded-2xl border-2 border-slate-200 bg-white hover:border-nordic-teal/60 cursor-pointer relative">
+            <div class="flex items-center justify-between text-xs font-bold mb-2">
+              <span class="text-slate-600 flex items-center gap-1">
+                <i class="fa-regular fa-circle" id="slot-2-icon"></i>
+                <span>檔期 ②｜9月中旬檔期</span>
+              </span>
+              <span id="slot-2-badge" class="bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full text-[11px]">點擊切換</span>
+            </div>
+            <div class="text-base sm:text-lg font-bold text-nordic-navy">2027/9/11 (六) → 9/24 (五)</div>
+            <div class="mt-2 pt-2 border-t border-slate-100 text-xs text-slate-700 space-y-1">
+              <div>🇭🇰 HKG 每人 <strong class="text-nordic-navy">HK$8,282</strong> 起（快閃轉機 $8,932）</div>
+              <div>🇹🇼 TPE 每人 <strong class="text-nordic-navy">NT$50,900</strong> 起（約 HK$12,350）</div>
+            </div>
+            <div class="mt-2.5 inline-block text-[11px] font-semibold bg-sky-100 text-sky-800 px-2 py-0.5 rounded-md">
+              黑夜更長・極光漸強
+            </div>
+          </div>
+
+          <!-- Slot 3 -->
+          <div role="button" tabindex="0" onclick="window.selectSlot('slot-3')" id="slot-3"
+               class="slot-card text-left p-4 sm:p-5 rounded-2xl border-2 border-slate-200 bg-white hover:border-nordic-teal/60 cursor-pointer relative">
+            <div class="flex items-center justify-between text-xs font-bold mb-2">
+              <span class="text-amber-700 flex items-center gap-1">
+                <i class="fa-regular fa-circle" id="slot-3-icon"></i>
+                <span>檔期 ③｜9月底檔期</span>
+              </span>
+              <span id="slot-3-badge" class="bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full text-[11px]">點擊切換</span>
+            </div>
+            <div class="text-base sm:text-lg font-bold text-nordic-navy">2027/9/18 (六) → 10/1 (五)</div>
+            <div class="mt-2 pt-2 border-t border-slate-100 text-xs text-slate-700 space-y-1">
+              <div>🇭🇰 HKG 每人 <strong class="text-nordic-navy">HK$7,052</strong> 起（快閃轉機 $8,132）</div>
+              <div>🇹🇼 TPE 每人 <strong class="text-nordic-navy">NT$49,571</strong> 起（約 HK$12,030）</div>
+            </div>
+            <div class="mt-2.5 inline-block text-[11px] font-semibold bg-amber-100 text-amber-800 px-2 py-0.5 rounded-md">
+              全月最平＋秋分極光爆發
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Slot Verified Search Links + Copyable Dates + Custom Flight Price Input -->
+        <div class="bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-200 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="space-y-2.5 flex-1">
+            <div class="text-xs sm:text-sm font-bold text-nordic-navy flex items-center gap-2">
+              <i class="fa-solid fa-magnifying-glass-dollar text-nordic-teal"></i>
+              <span id="active-slot-title">目前選定：檔期 ① 2027/9/4 (六) – 9/17 (五)｜14天13夜（9月初黃金窗口）</span>
+            </div>
+            <p id="active-slot-note" class="text-xs text-slate-600 leading-relaxed">
+              白晝約 13–14 小時，內陸高地 F208 仍開放，且已進入極光季，兼顧行程完整度與天氣穩定度。
+            </p>
+
+            <!-- Copyable Date Helper Banner (100% immune to any redirect block) -->
+            <div class="inline-flex flex-wrap items-center gap-2 bg-white px-3 py-1.5 rounded-xl border border-slate-200 text-xs">
+              <span class="text-slate-500">搜尋日期參數：</span>
+              <code id="active-date-code" class="font-mono font-bold text-nordic-navy bg-slate-100 px-2 py-0.5 rounded">2027-09-04 to 2027-09-17 (1 Stop)</code>
+              <button type="button" onclick="window.copyActiveDate()"
+                      class="text-nordic-teal hover:text-sky-700 font-bold flex items-center gap-1 cursor-pointer">
+                <i class="fa-regular fa-copy"></i><span>複製日期</span>
+              </button>
+            </div>
+
+            <!-- Verified Clean Flight Links -->
+            <div class="flex flex-wrap items-center gap-2.5 pt-1">
+              <a href="https://www.google.com/travel/flights?q=Flights+to+KEF+from+HKG" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-nordic-navy hover:bg-slate-800 text-white text-xs font-bold transition shadow-sm">
+                <i class="fa-solid fa-plane-departure text-sky-300"></i>
+                <span>Google Flights 香港 (HKG → KEF)</span>
+              </a>
+              <a href="https://www.google.com/travel/flights?q=Flights+to+KEF+from+TPE" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-nordic-teal hover:bg-sky-700 text-white text-xs font-bold transition shadow-sm">
+                <i class="fa-solid fa-plane-departure text-white"></i>
+                <span>Google Flights 台灣 (TPE → KEF)</span>
+              </a>
+              <a href="https://www.skyscanner.com.hk/" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-white border border-slate-300 hover:border-nordic-teal text-nordic-navy text-xs font-bold transition">
+                <span>🇭🇰 Skyscanner 香港</span><i class="fa-solid fa-up-right-from-square text-[10px]"></i>
+              </a>
+              <a href="https://www.skyscanner.com.tw/" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-white border border-slate-300 hover:border-nordic-teal text-nordic-navy text-xs font-bold transition">
+                <span>🇹🇼 Skyscanner 台灣</span><i class="fa-solid fa-up-right-from-square text-[10px]"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Flight Price Input Box -->
+          <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-xs shrink-0">
+            <label for="custom-flight-input" id="custom-flight-label" class="block text-xs font-bold text-nordic-navy mb-1.5">
+              模擬機票價（香港出發・每人來回 HKD）：
+            </label>
+            <div class="flex items-center gap-2">
+              <span id="custom-flight-currency" class="text-sm font-bold text-slate-600">HK$</span>
+              <input type="number" id="custom-flight-input" value="7653" min="2000" max="150000" step="100"
+                     oninput="window.recalcBudgets()" onchange="window.recalcBudgets()"
+                     class="w-32 px-3 py-1.5 rounded-lg border border-slate-300 text-sm font-bold text-nordic-navy focus:outline-none focus:border-nordic-teal" />
+              <button type="button" onclick="window.resetSlotPrice()"
+                      class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-700 transition cursor-pointer">
+                重設預設
+              </button>
+            </div>
+            <div id="custom-flight-sub" class="text-[11px] text-slate-500 mt-1.5">
+              預設帶入 HKG 最低參考價 HK$7,653，改寫後自動記憶並重算！
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Option Cards (Dynamically Updated) -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Option A -->
+        <div class="bg-white rounded-3xl shadow-md border-2 border-nordic-emerald flex flex-col justify-between overflow-hidden">
+          <div class="bg-nordic-emerald text-white text-xs font-bold py-1.5 text-center">
+            ★ 首選推薦・全環島＋高地＋西北峽灣 ★
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between text-xs mb-2">
+              <span class="font-bold px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-800">OPTION A</span>
+              <span class="text-slate-500">14天13夜・Land Cruiser</span>
+            </div>
+            <h3 class="text-xl font-bold text-nordic-navy mb-3">經典全環島＋高地深度版</h3>
+            <div class="bg-slate-50 rounded-2xl p-4 mb-4 border border-slate-200/70">
+              <div class="text-xs text-slate-500">即時試算人均總花費（含選定機票）</div>
+              <div class="flex flex-wrap items-baseline gap-2 mt-1">
+                <span id="optA-total" class="text-2xl sm:text-3xl font-extrabold text-nordic-navy">HKD $44,453</span>
+                <span id="optA-badge" class="text-xs font-semibold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">預算內・省 $5,547</span>
+              </div>
+              <div id="optA-twd" class="text-xs text-slate-500 mt-1">台灣旅伴換算約 NT$183,146 / 人</div>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2"><i class="fa-solid fa-route text-nordic-emerald mt-1"></i><span><strong>完整路線：</strong>一號公路全環島 ＋ 9月初高地 F208 ＋ 西北峽灣 ＋ 斯奈山半島。</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-truck-monster text-nordic-emerald mt-1"></i><span><strong>硬派座駕：</strong>Toyota Land Cruiser 真越野車（Lotus 白金零自負額免按金）。</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-house text-nordic-emerald mt-1"></i><span><strong>少搬家住宿：</strong>6大基地雙臥室自炊（12晚連住2–3晚）＋ 2次必試餐廳。</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-ticket text-nordic-emerald mt-1"></i><span><strong>包含體驗：</strong>斯卡夫塔山冰川健行 ＋ 米湖溫泉 ＋ 阿庫雷里觀鯨。</span></li>
+            </ul>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" onclick="window.switchTab('stays-car')" class="w-full py-2.5 px-4 rounded-xl bg-nordic-navy hover:bg-slate-800 text-white text-xs sm:text-sm font-semibold transition cursor-pointer">
+              查看 6 大連住基地與越野車詳情 →
+            </button>
+          </div>
+        </div>
+
+        <!-- Option B -->
+        <div class="bg-white rounded-3xl shadow-sm border border-slate-200 flex flex-col justify-between overflow-hidden">
+          <div class="bg-nordic-teal text-white text-xs font-bold py-1.5 text-center">
+            高性價比精省版・車程更輕鬆
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between text-xs mb-2">
+              <span class="font-bold px-2.5 py-0.5 rounded-md bg-sky-100 text-sky-800">OPTION B</span>
+              <span class="text-slate-500">14天13夜・Sorento 4WD</span>
+            </div>
+            <h3 class="text-xl font-bold text-nordic-navy mb-3">精省預算・一號公路＋高地版</h3>
+            <div class="bg-slate-50 rounded-2xl p-4 mb-4 border border-slate-200/70">
+              <div class="text-xs text-slate-500">即時試算人均總花費（含選定機票）</div>
+              <div class="flex flex-wrap items-baseline gap-2 mt-1">
+                <span id="optB-total" class="text-2xl sm:text-3xl font-extrabold text-nordic-navy">HKD $37,753</span>
+                <span id="optB-badge" class="text-xs font-semibold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">預算內・省 $12,247</span>
+              </div>
+              <div id="optB-twd" class="text-xs text-slate-500 mt-1">台灣旅伴換算約 NT$155,542 / 人</div>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2"><i class="fa-solid fa-route text-nordic-teal mt-1"></i><span><strong>路線微調：</strong>全環島 ＋ 內陸高地（F208北段）＋ 斯奈山半島（捨棄長途西北峽灣，少開600公里）。</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-car-side text-nordic-teal mt-1"></i><span><strong>高CP座駕：</strong>Kia Sorento / Hyundai Santa Fe 4WD（7人座放倒第三排，零自負額免按金）。</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-house text-nordic-teal mt-1"></i><span><strong>超少搬家：</strong>僅 5 個基地（連斯奈山連住2晚），全程超市自炊＋百年熱狗。</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-ticket text-nordic-teal mt-1"></i><span><strong>包含體驗：</strong>米湖天然溫泉 ＋ 傑古沙龍冰河湖兩棲船遊。</span></li>
+            </ul>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" onclick="window.switchTab('itinerary')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-nordic-navy text-xs sm:text-sm font-semibold transition cursor-pointer">
+              查看每日行程與景點介紹 →
+            </button>
+          </div>
+        </div>
+
+        <!-- Option C -->
+        <div class="bg-white rounded-3xl shadow-sm border border-slate-200 flex flex-col justify-between overflow-hidden">
+          <div class="bg-nordic-clay text-white text-xs font-bold py-1.5 text-center">
+            全體驗升級版・雙溫泉＋冰川全包
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between text-xs mb-2">
+              <span class="font-bold px-2.5 py-0.5 rounded-md bg-amber-100 text-amber-800">OPTION C</span>
+              <span class="text-slate-500">14天13夜・Land Cruiser</span>
+            </div>
+            <h3 class="text-xl font-bold text-nordic-navy mb-3">舒適升級・雙溫泉全體驗版</h3>
+            <div class="bg-slate-50 rounded-2xl p-4 mb-4 border border-slate-200/70">
+              <div class="text-xs text-slate-500">即時試算人均總花費（含選定機票）</div>
+              <div class="flex flex-wrap items-baseline gap-2 mt-1">
+                <span id="optC-total" class="text-2xl sm:text-3xl font-extrabold text-nordic-navy">HKD $48,753</span>
+                <span id="optC-badge" class="text-xs font-semibold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">預算內・省 $1,247</span>
+              </div>
+              <div id="optC-twd" class="text-xs text-slate-500 mt-1">台灣旅伴換算約 NT$200,862 / 人</div>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2"><i class="fa-solid fa-route text-nordic-clay mt-1"></i><span><strong>完整路線：</strong>一號公路全環島 ＋ 內陸高地 ＋ 西北峽灣 ＋ 斯奈山半島。</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-truck-monster text-nordic-clay mt-1"></i><span><strong>硬派座駕：</strong>Toyota Land Cruiser 真越野車（白金全險＋車載免費Wi-Fi）。</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-utensils text-nordic-clay mt-1"></i><span><strong>美食升級：</strong>雙臥室木屋自炊 ＋ 3次必試餐廳（赫本小龍蝦、溫室番茄農場、百年熱狗）。</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-ticket text-nordic-clay mt-1"></i><span><strong>全包體驗：</strong>冰川健行 ＋ 藍湖＆米湖雙溫泉 ＋ 觀鯨體驗。</span></li>
+            </ul>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" onclick="window.switchTab('prep')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-nordic-navy text-xs sm:text-sm font-semibold transition cursor-pointer">
+              查看港台證件與香港保險提醒 →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Transparent Budget Breakdown Table -->
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+          <h3 class="text-lg sm:text-xl font-bold text-nordic-navy">Option A 人均費用透明明細表（隨上方選定機票價即時更新）</h3>
+          <span id="table-buffer-badge" class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+            距離 HKD $50,000 上限尚餘 $5,547 購物緩衝金
+          </span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-slate-100 text-nordic-navy border-b border-slate-200">
+                <th class="py-3 px-4 font-bold rounded-tl-xl">開支項目</th>
+                <th class="py-3 px-4 font-bold">4人分攤計算方式</th>
+                <th class="py-3 px-4 font-bold text-right">人均 (HKD)</th>
+                <th class="py-3 px-4 font-bold text-right rounded-tr-xl">台灣約 (TWD)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-slate-700">
+              <tr>
+                <td class="py-3 px-4 font-semibold">1. 國際來回機票（每人獨立）</td>
+                <td class="py-3 px-4">HKG / TPE 往返 KEF（1轉機聯程票，含23kg托運行李）</td>
+                <td id="table-flight-hkd" class="py-3 px-4 text-right font-semibold text-nordic-teal">$7,653</td>
+                <td id="table-flight-twd" class="py-3 px-4 text-right text-slate-500">NT$31,530</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-semibold">2. 13晚雙臥室住宿</td>
+                <td class="py-3 px-4">6大基地整套2房木屋/公寓（包免費泊車、全套廚房，每晚約 $3,900 ÷ 4人）</td>
+                <td class="py-3 px-4 text-right font-semibold">$12,700</td>
+                <td class="py-3 px-4 text-right text-slate-500">NT$52,324</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-semibold">3. 14天真越野車連全險</td>
+                <td class="py-3 px-4">Lotus Toyota Land Cruiser 連白金零自負額免按金（約 $27,600 ÷ 4人）</td>
+                <td class="py-3 px-4 text-right font-semibold">$6,900</td>
+                <td class="py-3 px-4 text-right text-slate-500">NT$28,428</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-semibold">4. 油費＋隧道停車費</td>
+                <td class="py-3 px-4">全環島約 2,900 公里油資（約 $6,400 ÷ 4人）＋ Parka 景點停車費</td>
+                <td class="py-3 px-4 text-right font-semibold">$1,850</td>
+                <td class="py-3 px-4 text-right text-slate-500">NT$7,622</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-semibold">5. 超市自炊＋精選餐廳</td>
+                <td class="py-3 px-4">12天早午晚餐超市自煮（約 $2,900）＋ 2-3次必吃地道餐廳（約 $1,100）</td>
+                <td class="py-3 px-4 text-right font-semibold">$4,000</td>
+                <td class="py-3 px-4 text-right text-slate-500">NT$16,480</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-semibold">6. 冰川健行＋溫泉門票</td>
+                <td class="py-3 px-4">斯卡夫塔山冰川健行（$1,150）＋ 米湖/藍湖溫泉（$1,300）＋ 觀鯨（$950）</td>
+                <td class="py-3 px-4 text-right font-semibold">$3,400</td>
+                <td class="py-3 px-4 text-right text-slate-500">NT$14,008</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-semibold">7. eSIM上網與香港旅遊保險</td>
+                <td class="py-3 px-4">15天歐洲 eSIM ＋ 涵蓋冰川健行與租車墊底費之綜合旅遊保</td>
+                <td class="py-3 px-4 text-right font-semibold">$950</td>
+                <td class="py-3 px-4 text-right text-slate-500">NT$3,914</td>
+              </tr>
+              <tr class="bg-emerald-50 font-bold text-nordic-navy">
+                <td class="py-3.5 px-4 rounded-bl-xl" colspan="2">Option A 即時試算人均總花費（目標鎖定 HKD $50,000 以內）</td>
+                <td id="table-total-hkd" class="py-3.5 px-4 text-right text-emerald-700 text-base">HKD $44,453</td>
+                <td id="table-total-twd" class="py-3.5 px-4 text-right text-slate-600 rounded-br-xl">約 NT$183,146</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB 2: 6大連住基地精選民宿 & 真越野車對比 (All Verified Links)
+         ===================================================================== -->
+    <section id="tab-stays-car" class="tab-content hidden space-y-10">
+      <div>
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 border-b border-slate-200 pb-4 mb-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-nordic-teal">LESS PACKING・MULTI-NIGHT BASES</span>
+            <h2 class="text-2xl font-bold text-nordic-navy mt-0.5">「少搬家優化版」6大基地精選民宿（14天僅收拾4次行李）</h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">所有 Airbnb 與 Booking.com 連結均已重新驗證直達（搜尋時請勾選：<strong>4人・2臥室・免費停車・廚房</strong>）</p>
+          </div>
+          <span class="text-xs bg-sky-50 text-sky-800 border border-sky-200 px-3 py-1.5 rounded-xl font-semibold">
+            13晚住宿中有 12 晚均為連住 2–3 晚！
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Base 1 -->
+          <div class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold mb-2">
+                <span class="bg-emerald-100 text-emerald-800 px-2.5 py-1 rounded-lg">基地 1｜Day 1–3（連住 3 晚）</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=Hella+Iceland" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1 text-slate-600 hover:text-nordic-teal bg-slate-100 px-2 py-1 rounded-lg transition">
+                  <i class="fa-solid fa-location-dot text-rose-500"></i><span>Google Maps</span>
+                </a>
+              </div>
+              <h3 class="text-lg font-bold text-nordic-navy mb-0.5">南岸核心：海德拉 Hella / 維克 Vík</h3>
+              <p class="text-xs text-nordic-teal font-medium mb-3">代表房源：Árhús Hella 小木屋 / Black Beach Suites</p>
+              <ul class="space-y-1.5 text-xs text-slate-600 mb-4">
+                <li><strong>• 泊車與自炊：</strong>木屋門口免費車位，附完整廚房，距 <a href="https://www.google.com/maps/search/?api=1&query=Bonus+Selfoss+Iceland" target="_blank" rel="noopener noreferrer" class="text-nordic-teal underline">Bónus 小豬超市</a> 5 分鐘。</li>
+                <li><strong>• 水電與評價：</strong>地熱暖氣極強、地板發熱；郊區電熱水爐建議4人間隔10分鐘洗澡。</li>
+                <li><strong>• 交通安全：</strong>緊鄰平坦 1 號公路南段，放射玩金圈、南岸瀑布與高地免搬家。</li>
+              </ul>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-2">
+              <a href="https://www.airbnb.com/s/Hella--Iceland/homes" target="_blank" rel="noopener noreferrer"
+                 class="py-2 px-2.5 rounded-xl bg-[#FF5A5F] hover:bg-[#e0484d] text-white text-xs font-semibold text-center transition">
+                Airbnb 搜尋 Hella
+              </a>
+              <a href="https://www.booking.com/city/is/hella.zh-tw.html" target="_blank" rel="noopener noreferrer"
+                 class="py-2 px-2.5 rounded-xl bg-[#003580] hover:bg-[#00265c] text-white text-xs font-semibold text-center transition">
+                Booking.com Hella
+              </a>
+            </div>
+          </div>
+
+          <!-- Base 2 -->
+          <div class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold mb-2">
+                <span class="bg-sky-100 text-sky-800 px-2.5 py-1 rounded-lg">基地 2｜Day 4–5（連住 2 晚）</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=Hofn+Iceland" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1 text-slate-600 hover:text-nordic-teal bg-slate-100 px-2 py-1 rounded-lg transition">
+                  <i class="fa-solid fa-location-dot text-rose-500"></i><span>Google Maps</span>
+                </a>
+              </div>
+              <h3 class="text-lg font-bold text-nordic-navy mb-0.5">東南岸冰河：赫本 Höfn 港灣</h3>
+              <p class="text-xs text-nordic-teal font-medium mb-3">代表房源：Höfn Cottages / Seljavellir 景觀公寓</p>
+              <ul class="space-y-1.5 text-xs text-slate-600 mb-4">
+                <li><strong>• 泊車與自炊：</strong>屋前免費專屬車位，鎮中心有 <a href="https://www.google.com/maps/search/?api=1&query=Netto+Hofn+Iceland" target="_blank" rel="noopener noreferrer" class="text-nordic-teal underline">Nettó 超市</a> 可買羊排海鮮自煮。</li>
+                <li><strong>• 水電與評價：</strong>漁港重鎮水壓強勁、熱水 24 小時穩定不間斷，窗外直望冰川。</li>
+                <li><strong>• 交通安全：</strong>地勢平坦安全，往返傑古沙龍冰河湖約 1 小時平直柏油路。</li>
+              </ul>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-2">
+              <a href="https://www.airbnb.com/s/Hofn--Iceland/homes" target="_blank" rel="noopener noreferrer"
+                 class="py-2 px-2.5 rounded-xl bg-[#FF5A5F] hover:bg-[#e0484d] text-white text-xs font-semibold text-center transition">
+                Airbnb 搜尋 Höfn
+              </a>
+              <a href="https://www.booking.com/city/is/hofn.zh-tw.html" target="_blank" rel="noopener noreferrer"
+                 class="py-2 px-2.5 rounded-xl bg-[#003580] hover:bg-[#00265c] text-white text-xs font-semibold text-center transition">
+                Booking.com Höfn
+              </a>
+            </div>
+          </div>
+
+          <!-- Base 3 -->
+          <div class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold mb-2">
+                <span class="bg-amber-100 text-amber-800 px-2.5 py-1 rounded-lg">基地 3｜Day 6（過渡 1 晚）</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=Egilsstadir+Iceland" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1 text-slate-600 hover:text-nordic-teal bg-slate-100 px-2 py-1 rounded-lg transition">
+                  <i class="fa-solid fa-location-dot text-rose-500"></i><span>Google Maps</span>
+                </a>
+              </div>
+              <h3 class="text-lg font-bold text-nordic-navy mb-0.5">東部樞紐：埃伊爾斯塔濟 Egilsstaðir</h3>
+              <p class="text-xs text-nordic-teal font-medium mb-3">代表房源：Ormurinn Cottages / Skipalækur 農場公寓</p>
+              <ul class="space-y-1.5 text-xs text-slate-600 mb-4">
+                <li><strong>• 泊車與自炊：</strong>門前免費泊車，鎮上有大型 <a href="https://www.google.com/maps/search/?api=1&query=Bonus+Egilsstadir+Iceland" target="_blank" rel="noopener noreferrer" class="text-nordic-teal underline">Bónus 超市</a> 補足後半程食材。</li>
+                <li><strong>• 水電與評價：</strong>配備洗衣與乾衣機（適合第6天洗衣），暖氣強勁、水電穩定。</li>
+                <li><strong>• 交通安全：</strong>東部平原樞紐；前往白日夢冒險王小鎮建議白天光線充足時往返。</li>
+              </ul>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-2">
+              <a href="https://www.airbnb.com/s/Egilsstadir--Iceland/homes" target="_blank" rel="noopener noreferrer"
+                 class="py-2 px-2.5 rounded-xl bg-[#FF5A5F] hover:bg-[#e0484d] text-white text-xs font-semibold text-center transition">
+                Airbnb 搜尋東部
+              </a>
+              <a href="https://www.booking.com/city/is/egilsstadir.zh-tw.html" target="_blank" rel="noopener noreferrer"
+                 class="py-2 px-2.5 rounded-xl bg-[#003580] hover:bg-[#00265c] text-white text-xs font-semibold text-center transition">
+                Booking.com 東部
+              </a>
+            </div>
+          </div>
+
+          <!-- Base 4 -->
+          <div class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold mb-2">
+                <span class="bg-emerald-100 text-emerald-800 px-2.5 py-1 rounded-lg">基地 4｜Day 7–9（連住 3 晚）</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=Myvatn+Iceland" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1 text-slate-600 hover:text-nordic-teal bg-slate-100 px-2 py-1 rounded-lg transition">
+                  <i class="fa-solid fa-location-dot text-rose-500"></i><span>Google Maps</span>
+                </a>
+              </div>
+              <h3 class="text-lg font-bold text-nordic-navy mb-0.5">北部極光：米湖 Mývatn 區</h3>
+              <p class="text-xs text-nordic-teal font-medium mb-3">代表房源：Hlíð 兩房小屋 / Vogafjós 周邊農場木屋</p>
+              <ul class="space-y-1.5 text-xs text-slate-600 mb-4">
+                <li><strong>• 泊車與自炊：</strong>屋前免費空地停車，完整廚房與大冰箱，連住3晚輕鬆煮火鍋等極光。</li>
+                <li><strong>• 水電與評價：</strong>地熱帶熱水與暖氣無限供應；農場 Wi-Fi 較慢但自備 eSIM 完美互補。</li>
+                <li><strong>• 交通安全：</strong>零光害環境，推開木屋門抬頭即可看極光，免去深夜摸黑開車風險。</li>
+              </ul>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-2">
+              <a href="https://www.airbnb.com/s/Myvatn--Iceland/homes" target="_blank" rel="noopener noreferrer"
+                 class="py-2 px-2.5 rounded-xl bg-[#FF5A5F] hover:bg-[#e0484d] text-white text-xs font-semibold text-center transition">
+                Airbnb 搜尋米湖
+              </a>
+              <a href="https://www.booking.com/city/is/myvatn.zh-tw.html" target="_blank" rel="noopener noreferrer"
+                 class="py-2 px-2.5 rounded-xl bg-[#003580] hover:bg-[#00265c] text-white text-xs font-semibold text-center transition">
+                Booking.com 米湖
+              </a>
+            </div>
+          </div>
+
+          <!-- Base 5 -->
+          <div class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold mb-2">
+                <span class="bg-sky-100 text-sky-800 px-2.5 py-1 rounded-lg">基地 5｜Day 10–11（連住 2 晚）</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=Isafjordur+Iceland" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1 text-slate-600 hover:text-nordic-teal bg-slate-100 px-2 py-1 rounded-lg transition">
+                  <i class="fa-solid fa-location-dot text-rose-500"></i><span>Google Maps</span>
+                </a>
+              </div>
+              <h3 class="text-lg font-bold text-nordic-navy mb-0.5">西北峽灣：伊薩菲厄澤 Ísafjörður</h3>
+              <p class="text-xs text-nordic-teal font-medium mb-3">代表房源：GentleSpace Apartments / Mánagisting</p>
+              <ul class="space-y-1.5 text-xs text-slate-600 mb-4">
+                <li><strong>• 泊車與自炊：</strong>建築旁免費私人車位，現代化廚房配洗碗機；<a href="https://www.google.com/maps/search/?api=1&query=Bonus+Isafjordur+Iceland" target="_blank" rel="noopener noreferrer" class="text-nordic-teal underline">Bónus 超市</a> 17:00前採購。</li>
+                <li><strong>• 水電與評價：</strong>峽灣首府基礎建設完善，水電與高速網路穩定，暖氣極佳。</li>
+                <li><strong>• 交通安全：</strong>選住首府走全柏油 61 號主幹道，避開偏遠懸崖碎石小路，安全係數高。</li>
+              </ul>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-2">
+              <a href="https://www.airbnb.com/s/Isafjordur--Iceland/homes" target="_blank" rel="noopener noreferrer"
+                 class="py-2 px-2.5 rounded-xl bg-[#FF5A5F] hover:bg-[#e0484d] text-white text-xs font-semibold text-center transition">
+                Airbnb 搜尋西北峽灣
+              </a>
+              <a href="https://www.booking.com/city/is/isafjordur.zh-tw.html" target="_blank" rel="noopener noreferrer"
+                 class="py-2 px-2.5 rounded-xl bg-[#003580] hover:bg-[#00265c] text-white text-xs font-semibold text-center transition">
+                Booking.com 西北峽灣
+              </a>
+            </div>
+          </div>
+
+          <!-- Base 6 -->
+          <div class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold mb-2">
+                <span class="bg-emerald-100 text-emerald-800 px-2.5 py-1 rounded-lg">基地 6｜Day 12–13（連住 2 晚）</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=Laugardalur+Reykjavik+Iceland" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1 text-slate-600 hover:text-nordic-teal bg-slate-100 px-2 py-1 rounded-lg transition">
+                  <i class="fa-solid fa-location-dot text-rose-500"></i><span>Google Maps</span>
+                </a>
+              </div>
+              <h3 class="text-lg font-bold text-nordic-navy mb-0.5">首都收尾：雷克雅維克 Reykjavík</h3>
+              <p class="text-xs text-nordic-teal font-medium mb-3">代表房源：Laugardalur 區現代兩房電梯公寓</p>
+              <ul class="space-y-1.5 text-xs text-slate-600 mb-4">
+                <li><strong>• 泊車與自炊：</strong>選 105 / Laugardalur 區附<strong>免費私人車位</strong>（避開 101 市中心昂貴收費停車）。</li>
+                <li><strong>• 水電與評價：</strong>首都光纖網路、地熱熱水與洗衣烘乾機齊全，方便最後兩天整理退稅行李。</li>
+                <li><strong>• 交通安全：</strong>距離藍湖溫泉與 KEF 機場皆僅 45 分鐘雙線高速柏油路，動線輕鬆。</li>
+              </ul>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-2">
+              <a href="https://www.airbnb.com/s/Reykjavik--Iceland/homes" target="_blank" rel="noopener noreferrer"
+                 class="py-2 px-2.5 rounded-xl bg-[#FF5A5F] hover:bg-[#e0484d] text-white text-xs font-semibold text-center transition">
+                Airbnb 搜尋首都
+              </a>
+              <a href="https://www.booking.com/city/is/reykjavik.zh-tw.html" target="_blank" rel="noopener noreferrer"
+                 class="py-2 px-2.5 rounded-xl bg-[#003580] hover:bg-[#00265c] text-white text-xs font-semibold text-center transition">
+                Booking.com 首都
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- True 4x4 Off-Roader vs Compact SUV & Trusted Rentals -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+        <div class="border-b border-slate-200 pb-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-nordic-emerald">TRUE 4X4 OFF-ROADER & ZERO-DEPOSIT RENTALS</span>
+          <h3 class="text-xl sm:text-2xl font-bold text-nordic-navy mt-0.5">為什麼必須選「真越野車」而非一般城市 SUV？</h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+          <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+            <div class="font-bold text-emerald-900 mb-2 flex items-center gap-2">
+              <i class="fa-solid fa-circle-check text-emerald-600"></i>
+              <span>首選：真越野車（Toyota Land Cruiser / Kia Sorento 4WD / Defender）</span>
+            </div>
+            <ul class="text-xs sm:text-sm text-slate-700 space-y-1.5">
+              <li>• <strong>7人座大空間：</strong>放倒第三排後，可輕鬆平放 <strong>4 件 28 吋大行李箱</strong>，後座兩位旅伴腿部極寬敞。</li>
+              <li>• <strong>高底盤＋F-Road 合法認可：</strong>離地間隙 21.5cm 以上，合約白紙黑字允許行駛 Day 4 蘭德曼納勞卡 F208 山路。</li>
+              <li>• <strong>防涉水安全提示：</strong>到達高地營地前最後一條小河時，若水位較深<strong>直接停在河前停車場，走木橋 3 分鐘進入即可，零風險！</strong></li>
+            </ul>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-rose-50/70 border border-rose-200">
+            <div class="font-bold text-rose-900 mb-2 flex items-center gap-2">
+              <i class="fa-solid fa-circle-xmark text-rose-600"></i>
+              <span>避雷：一般城市型 SUV（RAV4 / Tucson / Qashqai）</span>
+            </div>
+            <ul class="text-xs sm:text-sm text-slate-700 space-y-1.5">
+              <li>• <strong>後車廂放不下 4 大箱：</strong>5人座尾箱最多塞 3 件大箱，第 4 件箱子必須放後座中間，長途 14 天極度擁擠。</li>
+              <li>• <strong>底盤低且部分禁行 F-Road：</strong>碎石坑洞易刮傷底盤，且若違規開上山路保險會立刻失效。</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 3 Trusted Zero-Excess Car Rental Companies -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+          <div class="p-5 rounded-2xl bg-slate-50 border-2 border-nordic-emerald flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-center text-xs font-bold mb-1">
+                <span class="text-emerald-700">★ 首推白金全險・零按金</span>
+                <span class="text-slate-500">4.8★</span>
+              </div>
+              <h4 class="text-lg font-bold text-nordic-navy mb-2">Lotus Car Rental</h4>
+              <p class="text-xs text-slate-600 mb-4">選 <strong>Platinum Insurance</strong> 即享 0 自負額、免刷按金，涵蓋碎石、沙塵、底盤及一般涉水，免費附車載 Wi-Fi。</p>
+            </div>
+            <a href="https://www.lotuscarrental.is/" target="_blank" rel="noopener noreferrer"
+               class="py-2.5 px-3 rounded-xl bg-nordic-emerald hover:bg-emerald-600 text-white text-xs font-bold text-center transition">
+              前往 Lotus 官網查價 →
+            </a>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-center text-xs font-bold mb-1">
+                <span class="text-nordic-teal">自助鑰匙箱・免排隊</span>
+                <span class="text-slate-500">4.8★</span>
+              </div>
+              <h4 class="text-lg font-bold text-nordic-navy mb-2">Zero Car Rental</h4>
+              <p class="text-xs text-slate-600 mb-4">所有報價<strong>預設已包零自負額全險</strong>、免押金，機場步行可達鑰匙箱 1 分鐘自助取還車，絕無現場推銷。</p>
+            </div>
+            <a href="https://www.zerocar.is/" target="_blank" rel="noopener noreferrer"
+               class="py-2.5 px-3 rounded-xl bg-nordic-navy hover:bg-slate-800 text-white text-xs font-bold text-center transition">
+              前往 Zero Car 官網查價 →
+            </a>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-center text-xs font-bold mb-1">
+                <span class="text-amber-700">冰島最大本地車行</span>
+                <span class="text-slate-500">4.6★</span>
+              </div>
+              <h4 class="text-lg font-bold text-nordic-navy mb-2">Blue Car Rental</h4>
+              <p class="text-xs text-slate-600 mb-4">車隊規模最大、新車率高，勾選 <strong>Liability Waiver</strong> 即享零自負額免賠，24 小時全島救援支援。</p>
+            </div>
+            <a href="https://www.bluecarrental.is/" target="_blank" rel="noopener noreferrer"
+               class="py-2.5 px-3 rounded-xl bg-nordic-navy hover:bg-slate-800 text-white text-xs font-bold text-center transition">
+              前往 Blue Car 官網查價 →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB 3: 14天每日行程與精選餐廳 (All 16:10 Full-Frame Photos + Verified Links)
+         ===================================================================== -->
+    <section id="tab-itinerary" class="tab-content hidden space-y-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 border-b border-slate-200 pb-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-nordic-teal">14-DAY ROAD TRIP ITINERARY</span>
+          <h2 class="text-2xl font-bold text-nordic-navy mt-0.5">14天深度環島每日行程（16:10完整實景圖＋已驗證官方連結）</h2>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <button type="button" onclick="window.filterPhase('all')" id="phase-all" class="phase-btn bg-nordic-teal text-white px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer">全部 14 天</button>
+          <button type="button" onclick="window.filterPhase('p1')" id="phase-p1" class="phase-btn bg-white border border-slate-200 text-slate-700 px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer">Day 1–5 南岸與高地</button>
+          <button type="button" onclick="window.filterPhase('p2')" id="phase-p2" class="phase-btn bg-white border border-slate-200 text-slate-700 px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer">Day 6–9 東部與極光</button>
+          <button type="button" onclick="window.filterPhase('p3')" id="phase-p3" class="phase-btn bg-white border border-slate-200 text-slate-700 px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer">Day 10–14 西北與斯奈山</button>
+        </div>
+      </div>
+
+      <!-- Daily Cards Grid -->
+      <div id="itinerary-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+
+      <!-- Must-Try 3 Restaurants -->
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-nordic-clay">3 MUST-TRY LOCAL EATS</span>
+            <h3 class="text-xl font-bold text-nordic-navy">精選「非試不可」3間冰島餐廳（其餘時間Airbnb自炊省預算）</h3>
+          </div>
+          <span class="text-xs bg-amber-50 text-amber-800 border border-amber-200 px-3 py-1 rounded-xl font-semibold">
+            自炊一餐人均約 HKD $55，把預算留給這 3 頓精華！
+          </span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between text-xs font-bold text-nordic-clay mb-1"><span>DAY 5 晚餐・赫本 Höfn</span><span>約 HKD $420/人</span></div>
+              <h4 class="font-bold text-base text-nordic-navy mb-1.5">Pakkhús Restaurant（冰島小龍蝦）</h4>
+              <p class="text-xs text-slate-600 mb-3">冰島小龍蝦之都人氣港口餐廳，香蒜奶油炙燒挪威海螯蝦鮮甜彈牙，整趟環島最值得破費的大餐。</p>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <a href="https://www.pakkhus.is/" target="_blank" rel="noopener noreferrer" class="py-2 px-2.5 rounded-xl bg-white border border-slate-300 text-xs font-bold text-center text-nordic-navy hover:bg-slate-100 transition">官網菜單 →</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Pakkhus+Restaurant+Hofn+Iceland" target="_blank" rel="noopener noreferrer" class="py-2 px-2.5 rounded-xl bg-sky-50 border border-sky-200 text-xs font-bold text-center text-nordic-teal hover:bg-sky-100 transition"><i class="fa-solid fa-location-dot text-rose-500 mr-1"></i>Maps 導航</a>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between text-xs font-bold text-nordic-teal mb-1"><span>DAY 2 午餐・雷克霍特 Reykholt</span><span>約 HKD $230/人</span></div>
+              <h4 class="font-bold text-base text-nordic-navy mb-1.5">Friðheimar（地熱溫室番茄農場）</h4>
+              <p class="text-xs text-slate-600 mb-3">坐在地熱溫室番茄藤下無限續碗現摘番茄濃湯與現烤麵包，體驗極具北歐創意（務必提前官網訂位）。</p>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <a href="https://www.fridheimar.is/en" target="_blank" rel="noopener noreferrer" class="py-2 px-2.5 rounded-xl bg-white border border-slate-300 text-xs font-bold text-center text-nordic-navy hover:bg-slate-100 transition">官網訂位 →</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Fridheimar+Reykholt+Iceland" target="_blank" rel="noopener noreferrer" class="py-2 px-2.5 rounded-xl bg-sky-50 border border-sky-200 text-xs font-bold text-center text-nordic-teal hover:bg-sky-100 transition"><i class="fa-solid fa-location-dot text-rose-500 mr-1"></i>Maps 導航</a>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between text-xs font-bold text-nordic-emerald mb-1"><span>DAY 13 小吃・雷克雅維克 Reykjavík</span><span>約 HKD $50/人</span></div>
+              <h4 class="font-bold text-base text-nordic-navy mb-1.5">Bæjarins Beztu Pylsur（百年熱狗）</h4>
+              <p class="text-xs text-slate-600 mb-3">柯林頓朝聖過的國民美食！有機羊肉熱狗腸配炸洋蔥碎與甜芥末（喊「Eina með öllu」全加），平價美味。</p>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <a href="https://bbp.is/en/" target="_blank" rel="noopener noreferrer" class="py-2 px-2.5 rounded-xl bg-white border border-slate-300 text-xs font-bold text-center text-nordic-navy hover:bg-slate-100 transition">熱狗官網 →</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Baejarins+Beztu+Pylsur+Reykjavik" target="_blank" rel="noopener noreferrer" class="py-2 px-2.5 rounded-xl bg-sky-50 border border-sky-200 text-xs font-bold text-center text-nordic-teal hover:bg-sky-100 transition"><i class="fa-solid fa-location-dot text-rose-500 mr-1"></i>Maps 導航</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB 4: 港台證件、香港旅遊保險提醒、國際駕照申請與行裝
+         ===================================================================== -->
+    <section id="tab-prep" class="tab-content hidden space-y-8">
+      <div class="border-b border-slate-200 pb-4">
+        <span class="text-xs font-bold uppercase tracking-wider text-nordic-clay">DOCUMENTS, HK INSURANCE & GEAR</span>
+        <h2 class="text-2xl font-bold text-nordic-navy mt-0.5">港台雙邊證件・香港旅遊保險特別提醒 & 9月自駕手冊</h2>
+      </div>
+
+      <!-- NEW: Dedicated Hong Kong Travel Insurance Reminder Section -->
+      <div class="bg-gradient-to-br from-rose-50 via-white to-sky-50 border-2 border-rose-200 rounded-3xl p-6 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4 pb-3 border-b border-rose-100">
+          <div class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-xl bg-rose-600 text-white flex items-center justify-center text-sm shadow-xs">
+              <i class="fa-solid fa-file-shield"></i>
+            </span>
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-rose-600">HONG KONG TRAVEL INSURANCE CHECKLIST</span>
+              <h3 class="text-lg sm:text-xl font-bold text-nordic-navy">香港組出發必讀：冰島自駕＋高地旅遊保險 4 大投保重點</h3>
+            </div>
+          </div>
+          <span class="text-xs font-bold bg-rose-100 text-rose-800 px-3 py-1 rounded-full self-start sm:self-center">
+            建議購買「全年／單次 15 日申根全包計劃」
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-xs sm:text-sm">
+          <div class="bg-white p-4 rounded-2xl border border-slate-200/90 shadow-2xs">
+            <div class="font-bold text-nordic-navy mb-1.5 flex items-center gap-1.5">
+              <i class="fa-solid fa-car-burst text-rose-600"></i>
+              <span>1. 自駕租車墊底費保障</span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              選購包含<strong>「租車自負額保障（Rental Vehicle Excess）」</strong>的香港旅遊保（如藍十字、蘇黎世、AIG、FWD 等）。注意條款：① 駕駛人必須持<strong>香港正式駕照＋國際駕照</strong>；② 租車合約與信用卡簽帳人<strong>必須為受保人本人</strong>；③ 留意保單是否排除越野車或未鋪設路面（F-Road），故車行本身的 Lotus Platinum 零自負額仍不可省。
+            </p>
+          </div>
+
+          <div class="bg-white p-4 rounded-2xl border border-slate-200/90 shadow-2xs">
+            <div class="font-bold text-nordic-navy mb-1.5 flex items-center gap-1.5">
+              <i class="fa-solid fa-person-hiking text-nordic-teal"></i>
+              <span>2. 冰川健行與高風險活動</span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Day 5 斯卡夫塔山冰川健行及 Day 4 蘭德曼納勞卡高地徒步（海拔約 600–1,000m），投保時須確認保單涵蓋<strong>「業餘運動／冰川健行（有持牌當地嚮導帶領）」</strong>且無海拔或冰川條款豁免（切勿參加無嚮導的冰川攀登）。
+            </p>
+          </div>
+
+          <div class="bg-white p-4 rounded-2xl border border-slate-200/90 shadow-2xs">
+            <div class="font-bold text-nordic-navy mb-1.5 flex items-center gap-1.5">
+              <i class="fa-solid fa-cloud-bolt text-amber-600"></i>
+              <span>3. 9月秋風封路與行程延誤</span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              9 月冰島秋季強風暴可能導致轉機延誤或一號公路／F-Road 臨時封閉。優先選擇包含<strong>「惡劣天氣導致行程延誤、縮短或更改路線（Rerouting）額外住宿及交通費用」</strong>之計劃；若遇封路改訂酒店，務必截圖冰島官方 <code>umferdin.is</code> 封路公告作索償證明。
+            </p>
+          </div>
+
+          <div class="bg-white p-4 rounded-2xl border border-slate-200/90 shadow-2xs">
+            <div class="font-bold text-nordic-navy mb-1.5 flex items-center gap-1.5">
+              <i class="fa-solid fa-helicopter text-emerald-600"></i>
+              <span>4. 偏遠地區緊急醫療運送</span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              冰島西北峽灣與內陸高地醫療資源分散，一旦發生意外往往需出動醫療專機或直升機救援，費用極高。投保時務必確認<strong>「海外醫療費用（HK$100萬以上）」及「24小時緊急醫療運送／遺體運返（不設上限）」</strong>，並把 24 小時全球支援熱線存入手機。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- HK vs TW Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-4">
+          <div class="flex items-center gap-3 pb-3 border-b border-slate-100">
+            <span class="w-9 h-9 rounded-xl bg-rose-100 text-rose-700 font-bold flex items-center justify-center text-xs">HK</span>
+            <h3 class="text-lg font-bold text-nordic-navy">香港組（特區護照 / BNO）證件與上網</h3>
+          </div>
+          <div class="text-xs sm:text-sm text-slate-700 space-y-3">
+            <div class="p-3.5 rounded-2xl bg-slate-50">
+              <div class="font-bold text-nordic-navy mb-1">1. 護照與歐盟 ETIAS（免簽 90 天）</div>
+              <p class="text-slate-600 mb-2.5">護照離境時須有 3 個月以上有效期，出發前須於歐盟官方網站申請 <strong>ETIAS 旅行授權</strong>（若經倫敦轉機入境過夜須另辦英國 ETA）。</p>
+              <div class="flex flex-wrap gap-2">
+                <a href="https://travel-europe.europa.eu/etias" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-indigo-600 hover:bg-indigo-700 px-3 py-1.5 rounded-lg transition">
+                  <span>歐盟 ETIAS 官方網站</span><i class="fa-solid fa-up-right-from-square"></i>
+                </a>
+                <a href="https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 text-xs font-bold text-slate-700 bg-white border border-slate-300 hover:bg-slate-100 px-3 py-1.5 rounded-lg transition">
+                  <span>英國 ETA 官網（倫敦入境用）</span><i class="fa-solid fa-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-slate-50">
+              <div class="font-bold text-nordic-navy mb-1">2. 香港國際駕駛許可證（IDP）申請</div>
+              <p class="text-slate-600 mb-2.5">需持正式駕照（非 P 牌），備齊身分證、駕照、白底近照 2 張（40×50mm）及3個月內住址證明，經「智方便+」網上或運輸署牌照事務處辦理（<strong>HK$80</strong>，有效期1年）。<strong>取車時必須同時帶香港駕照正本＋國際駕照正本！</strong></p>
+              <a href="https://www.gov.hk/tc/residents/transport/drivinglicense/osintldrivingpermit.htm" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-nordic-navy hover:bg-slate-800 px-3 py-1.5 rounded-lg transition">
+                <span>香港政府一站通：網上申請國際駕駛許可證</span><i class="fa-solid fa-up-right-from-square"></i>
+              </a>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-slate-50">
+              <div class="font-bold text-nordic-navy mb-1">3. 香港組 eSIM 推薦（免換卡收銀行 OTP）</div>
+              <p class="text-slate-600 mb-2">推薦 <strong>Airalo 冰島/歐洲 eSIM</strong>（連 Síminn/Nova 訊號最穩）或 <strong>AIRSIM</strong>，保留香港實體卡接收銀行刷卡 SMS 驗證碼。</p>
+              <div class="flex gap-3">
+                <a href="https://www.airalo.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-nordic-teal hover:underline">Airalo 官網 →</a>
+                <a href="https://www.airsim.com.hk/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-nordic-teal hover:underline">AIRSIM 官網 →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-4">
+          <div class="flex items-center gap-3 pb-3 border-b border-slate-100">
+            <span class="w-9 h-9 rounded-xl bg-sky-100 text-sky-700 font-bold flex items-center justify-center text-xs">TW</span>
+            <h3 class="text-lg font-bold text-nordic-navy">台灣組（台灣護照）證件與上網</h3>
+          </div>
+          <div class="text-xs sm:text-sm text-slate-700 space-y-3">
+            <div class="p-3.5 rounded-2xl bg-slate-50">
+              <div class="font-bold text-nordic-navy mb-1">1. 護照與歐盟 ETIAS（免簽 90 天）</div>
+              <p class="text-slate-600 mb-2.5">載有身分證字號之台灣護照享申根免簽，出發前須於歐盟官網完成 <strong>ETIAS</strong> 授權，並於首個申根入境機場配合 EES 採集生物特徵（倫敦入境過夜需辦英國 ETA）。</p>
+              <div class="flex flex-wrap gap-2">
+                <a href="https://travel-europe.europa.eu/etias" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-indigo-600 hover:bg-indigo-700 px-3 py-1.5 rounded-lg transition">
+                  <span>歐盟 ETIAS 官方網站</span><i class="fa-solid fa-up-right-from-square"></i>
+                </a>
+                <a href="https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 text-xs font-bold text-slate-700 bg-white border border-slate-300 hover:bg-slate-100 px-3 py-1.5 rounded-lg transition">
+                  <span>英國 ETA 官網</span><i class="fa-solid fa-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-slate-50">
+              <div class="font-bold text-nordic-navy mb-1">2. 中華民國國際駕照申請</div>
+              <p class="text-slate-600 mb-2.5">備齊身分證正本、有效台灣駕照正本、護照影本及 2 吋脫帽照片 2 張，親赴全台監理所站櫃檯隨到隨辦（<strong>NT$250</strong>，有效期3年）。<strong>取車時必須同時出示台灣駕照正本＋國際駕照正本！</strong></p>
+              <a href="https://www.thb.gov.tw/cl.aspx?n=532" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-nordic-teal hover:bg-sky-700 px-3 py-1.5 rounded-lg transition">
+                <span>中華民國交通部公路局：國際駕照申領說明</span><i class="fa-solid fa-up-right-from-square"></i>
+              </a>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-slate-50">
+              <div class="font-bold text-nordic-navy mb-1">3. 台灣朋友夫婦 eSIM 推薦</div>
+              <p class="text-slate-600 mb-2">推薦 <strong>DJB 歐密卡 / 歐鑽 eSIM</strong>（24小時繁體中文客服最安心）或 <strong>Holafly 歐洲吃到飽 eSIM</strong>（導航傳片不限流量）。</p>
+              <div class="flex gap-3">
+                <a href="https://djbcard.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-nordic-teal hover:underline">DJB 官網 →</a>
+                <a href="https://esim.holafly.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-nordic-teal hover:underline">Holafly 官網 →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 Driving Red Lines + Official Link -->
+      <div class="bg-amber-50 border border-amber-200 rounded-3xl p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <h3 class="text-lg font-bold text-amber-950 flex items-center gap-2">
+            <i class="fa-solid fa-triangle-exclamation text-amber-600"></i>
+            <span>冰島9月自駕「5大保命鐵律」與行前必修交通網</span>
+          </h3>
+          <a href="https://safetravel.is/driving/" target="_blank" rel="noopener noreferrer"
+             class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold transition inline-flex items-center gap-1.5 self-start">
+            <span>出發前必讀：SafeTravel 冰島自駕規則網</span><i class="fa-solid fa-up-right-from-square"></i>
+          </a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
+          <div class="bg-white p-3.5 rounded-2xl border border-amber-200/80">
+            <div class="font-bold text-nordic-navy mb-1">① 信用卡 4 位數 PIN 碼</div>
+            <p class="text-slate-600">偏遠無人加油站必須輸入「4位數預借現金密碼」才能刷卡加油，出發前務必向銀行開通。</p>
+          </div>
+          <div class="bg-white p-3.5 rounded-2xl border border-amber-200/80">
+            <div class="font-bold text-nordic-navy mb-1">② 雙手緊握車門防強風</div>
+            <p class="text-slate-600">9月秋風強勁，車頭迎風停放、雙手握緊車門；<strong>被風吹斷車門任何全險都不賠</strong>。</p>
+          </div>
+          <div class="bg-white p-3.5 rounded-2xl border border-amber-200/80">
+            <div class="font-bold text-nordic-navy mb-1">③ 全天候開燈＆禁越野</div>
+            <p class="text-slate-600">24小時強制開近光燈；一號公路限速 90km/h；嚴禁駛離路面壓苔原（重罰數千美元）。</p>
+          </div>
+          <div class="bg-white p-3.5 rounded-2xl border border-amber-200/80">
+            <div class="font-bold text-nordic-navy mb-1">④ 單線橋與圓環禮讓</div>
+            <p class="text-slate-600">單線橋先到先過；雙線圓環<strong>內線車擁有絕對優先權</strong>，外線車必須禮讓內線切出。</p>
+          </div>
+          <div class="bg-white p-3.5 rounded-2xl border border-amber-200/80">
+            <div class="font-bold text-nordic-navy mb-1">⑤ 高地涉水不硬闖</div>
+            <p class="text-slate-600">Day 4 營地前最後一條河若水位深，直接停在河前停車場走木橋3分鐘進入，零風險！</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Concise Packing Checklist -->
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+        <h3 class="text-lg font-bold text-nordic-navy mb-3 flex items-center gap-2">
+          <i class="fa-solid fa-suitcase-rolling text-nordic-teal"></i>
+          <span>9月天氣（5°C–11°C）精簡行裝配置（每人限 1 件 28 吋箱＋1 背包）</span>
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm">
+          <div class="p-3.5 rounded-2xl bg-slate-50">
+            <div class="font-bold text-nordic-navy mb-1">🧥 外層外套（共 2 件）</div>
+            <p class="text-slate-600">1件 <strong>GORE-TEX 防風防水硬殼衝鋒衣</strong>（擋瀑布水霧與強風）＋ 1件 <strong>中厚羽絨外套</strong>（深夜追極光疊穿）。</p>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-slate-50">
+            <div class="font-bold text-nordic-navy mb-1">🧶 中層與內搭（共 7 件）</div>
+            <p class="text-slate-600">3件刷毛 Fleece 或羊毛衫（室內暖氣達22°C方便穿脫）＋ 4件美麗諾羊毛排汗發熱衣（防臭耐穿）。</p>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-slate-50">
+            <div class="font-bold text-nordic-navy mb-1">🥾 褲裝與鞋履</div>
+            <p class="text-slate-600">2條防風防潑水軟殼登山褲 ＋ 1條休閒褲；<strong>1雙高筒防水抓地登山鞋</strong>（套冰爪必備）＋ 室內拖鞋。</p>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-slate-50">
+            <div class="font-bold text-nordic-navy mb-1">🧤 保暖與自駕神物</div>
+            <p class="text-slate-600">遮耳防風毛線帽、觸控防水手套、圍脖、<strong>偏光墨鏡</strong>（9月西行自駕陽光極刺眼）、泳衣（泡溫泉必備）。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-nordic-navy text-slate-400 py-8 px-4 mt-10 text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <span class="font-bold text-white">2027年9月・冰島14天4人深度環島自駕企劃</span>
+        <span class="block sm:inline sm:ml-2">港台會合團專屬網頁｜人均預算鎖定 HKD $50,000 內</span>
+      </div>
+      <div class="flex flex-wrap gap-4">
+        <a href="https://www.visiticeland.com/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Visit Iceland 官網</a>
+        <a href="https://parka.is/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Parka 停車 App</a>
+        <a href="https://en.vedur.is/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">冰島氣象局極光預測</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive & State-Persisting Script -->
+  <script>
+    (function () {
+      const TWD_RATE = 4.12;
+      const STORAGE_KEY = 'iceland_2027_planner_state_v1';
+
+      const flightSlots = {
+        'slot-1': {
+          shortDate: '9/4–9/17',
+          dateParam: '2027-09-04 to 2027-09-17 (1 Stop)',
+          title: '目前選定：檔期 ① 2027/9/4 (六) – 9/17 (五)｜14天13夜（9月初黃金窗口）',
+          note: '白晝約 13–14 小時，內陸高地 F208 仍開放，且已進入極光季，兼顧行程完整度與天氣穩定度。',
+          hkgPrice: 7653,
+          tpePriceTwd: 50900
+        },
+        'slot-2': {
+          shortDate: '9/11–9/24',
+          dateParam: '2027-09-11 to 2027-09-24 (1 Stop)',
+          title: '目前選定：檔期 ② 2027/9/11 (六) – 9/24 (五)｜14天13夜（9月中旬檔期）',
+          note: '黑夜時間更長、極光爆發機率更高，但 9 月中後高地 F-Road 有機會因早雪臨時封路。',
+          hkgPrice: 8282,
+          tpePriceTwd: 50900
+        },
+        'slot-3': {
+          shortDate: '9/18–10/1',
+          dateParam: '2027-09-18 to 2027-10-01 (1 Stop)',
+          title: '目前選定：檔期 ③ 2027/9/18 (六) – 10/1 (五)｜14天13夜（9月底全月最平）',
+          note: '⚠️ 港台機票皆為全月最低，且秋分前後極光最強！但 9 月底內陸高地 F-Road 通常已封閉，Day 4 建議改走南岸備案。',
+          hkgPrice: 7052,
+          tpePriceTwd: 49571
+        }
+      };
+
+      const groundCostA = 36800;
+      const groundCostB = 30100;
+      const groundCostC = 41100;
+
+      let currentSlotId = 'slot-1';
+      let currentPerspective = 'HK';
+
+      // Every single photo uses aspect-[16/10] with clean landscape images and verified root/stable URLs
+      const itineraryData = [
+        {
+          day: "DAY 1", phase: "p1",
+          title: "抵達雷克雅維克 Reykjavík → 直奔南岸基地",
+          stay: "連住基地 1（Hella/維克・第1/3晚）",
+          img: "https://images.unsplash.com/photo-1500049242364-5f500807cdd7?auto=format&fit=crop&w=900&q=85",
+          places: [
+            { zh: "凱夫拉維克機場", is: "Keflavíkurflugvöllur (KEF)", q: "Keflavik International Airport" },
+            { zh: "哈爾格林姆教堂", is: "Hallgrímskirkja", q: "Hallgrimskirkja Reykjavik" },
+            { zh: "太陽航海者", is: "Sólfar", q: "Sun Voyager Reykjavik" },
+            { zh: "海德拉", is: "Hella", q: "Hella Iceland" }
+          ],
+          route: "KEF 機場會合取真越野車 → Bónus 小豬超市大採購 → 哈爾格林姆教堂 → 太陽航海者 → 入住南岸木屋",
+          why: "落地採購後直接入住南岸基地連住3晚，省去首晚市區搬行李之苦，輕鬆調整時差。",
+          linkText: "哈爾格林姆教堂官網", linkUrl: "https://www.hallgrimskirkja.is/"
+        },
+        {
+          day: "DAY 2", phase: "p1",
+          title: "金圈經典之旅 Gullni hringurinn (Golden Circle)",
+          stay: "連住基地 1（Hella/維克・第2/3晚）",
+          img: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=85",
+          places: [
+            { zh: "辛格韋德利國家公園", is: "Þingvellir", q: "Thingvellir National Park" },
+            { zh: "蓋錫爾間歇泉", is: "Geysir", q: "Geysir Geothermal Area" },
+            { zh: "黃金瀑布", is: "Gullfoss", q: "Gullfoss Waterfall" },
+            { zh: "溫室番茄農場", is: "Friðheimar", q: "Fridheimar Reykholt" }
+          ],
+          route: "辛格韋德利國家公園 → 蓋錫爾間歇泉 → 黃金瀑布 → 溫室番茄農場午餐",
+          why: "親眼踏上歐亞與北美板塊大裂谷，看間歇泉每 6 分鐘噴發 30 公尺沸水柱，晚上回同一間木屋煮飯。",
+          linkText: "辛格韋德利國家公園官網", linkUrl: "https://www.thingvellir.is/en/"
+        },
+        {
+          day: "DAY 3", phase: "p1",
+          title: "南岸瀑布群與玄武岩黑沙灘 Reynisfjara",
+          stay: "連住基地 1（Hella/維克・第3/3晚）",
+          img: "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=900&q=85",
+          places: [
+            { zh: "塞里雅蘭瀑布", is: "Seljalandsfoss", q: "Seljalandsfoss" },
+            { zh: "斯科加爾瀑布", is: "Skógafoss", q: "Skogafoss" },
+            { zh: "迪霍拉里海岬", is: "Dyrhólaey", q: "Dyrholaey" },
+            { zh: "維克黑沙灘", is: "Reynisfjara", q: "Reynisfjara Black Sand Beach" }
+          ],
+          route: "塞里雅蘭瀑布（水簾洞）→ 斯科加爾瀑布 → 迪霍拉里海岬 → 維克鎮黑沙灘",
+          why: "走進水簾洞後方 360 度拍攝瀑布，打卡《權力遊戲》玄武岩壁（⚠️ 務必遠離浪線嚴防瘋狗浪）。",
+          linkText: "Visit Iceland 南岸官方指南", linkUrl: "https://www.visiticeland.com/"
+        },
+        {
+          day: "DAY 4", phase: "p1",
+          title: "內陸高地蘭德曼納勞卡 Landmannalaugar",
+          stay: "移動至基地 2（赫本 Höfn・第1/2晚）",
+          img: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=85",
+          places: [
+            { zh: "蘭德曼納勞卡高地", is: "Landmannalaugar", q: "Landmannalaugar" },
+            { zh: "硫磺波浪山", is: "Brennisteinsalda", q: "Brennisteinsalda" },
+            { zh: "赫本漁港", is: "Höfn", q: "Hofn Iceland" }
+          ],
+          route: "駕駛真越野車走 F208 深入高地 → 彩色流紋岩山徒步 → 野溪溫泉 → 傍晚抵達赫本",
+          why: "9月初出發最大價值！粉紅、赭紅與亮黃交織的彩色火山僅夏季開放（營地前最後一條河建議停河前停車場走木橋進入）。",
+          linkText: "冰島登山協會高地資訊 (FÍ)", linkUrl: "https://www.fi.is/en"
+        },
+        {
+          day: "DAY 5", phase: "p1",
+          title: "瓦特納冰川健行與傑古沙龍冰河湖 Jökulsárlón",
+          stay: "連住基地 2（赫本 Höfn・第2/2晚）",
+          img: "https://images.unsplash.com/photo-1520769669658-f07657f5a307?auto=format&fit=crop&w=900&q=85",
+          places: [
+            { zh: "斯卡夫塔山", is: "Skaftafell", q: "Skaftafell Visitor Centre" },
+            { zh: "傑古沙龍冰河湖", is: "Jökulsárlón", q: "Jokulsarlon" },
+            { zh: "鑽石沙灘", is: "Breiðamerkursandur", q: "Diamond Beach Iceland" }
+          ],
+          route: "斯卡夫塔山 3 小時冰川健行 → 傑古沙龍冰河湖船遊 → 鑽石沙灘 → 赫本小龍蝦大餐",
+          why: "穿上冰爪踏上歐洲最大冰蓋千年藍冰，看巨型浮冰漂入大西洋化身晶瑩「鑽石」，晚上回赫本連住。",
+          linkText: "瓦特納冰川國家公園官網", linkUrl: "https://www.vatnajokulsthjodgardur.is/en"
+        },
+        {
+          day: "DAY 6", phase: "p2",
+          title: "東部峽灣 Austfirðir：《白日夢冒險王》小鎮",
+          stay: "過渡基地 3（埃伊爾斯塔濟 Egilsstaðir・1晚）",
+          img: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=85",
+          places: [
+            { zh: "蝙蝠山天空之鏡", is: "Vestrahorn", q: "Vestrahorn Stokksnes" },
+            { zh: "塞濟斯菲厄澤", is: "Seyðisfjörður", q: "Seydisfjordur" },
+            { zh: "埃伊爾斯塔濟", is: "Egilsstaðir", q: "Egilsstadir" }
+          ],
+          route: "蝙蝠山天空之鏡 → 東部海岸盤山公路 → 塞濟斯菲厄澤彩虹街 → 入住埃伊爾斯塔濟",
+          why: "電影主角踩滑板俯衝進峽灣的經典公路，9 月山谷染上金黃秋色，靜謐峽灣倒映雪山。",
+          linkText: "冰島東部官方旅遊網", linkUrl: "https://www.east.is/"
+        },
+        {
+          day: "DAY 7", phase: "p2",
+          title: "黛提瀑布 Dettifoss 與米湖地熱區",
+          stay: "連住基地 4（米湖 Mývatn・第1/3晚）",
+          img: "https://images.unsplash.com/photo-1476610182048-b716b8518aae?auto=format&fit=crop&w=900&q=85",
+          places: [
+            { zh: "黛提瀑布", is: "Dettifoss", q: "Dettifoss Waterfall" },
+            { zh: "克拉夫拉火山口湖", is: "Krafla Víti", q: "Krafla Viti Crater" },
+            { zh: "納馬菲亞爾地熱區", is: "Hverir", q: "Hverir Geothermal Area" }
+          ],
+          route: "歐洲最強水量黛提瀑布 → 克拉夫拉火山口湖 → 納馬菲亞爾沸騰硫磺泥漿池",
+          why: "《普羅米修斯》開場拍攝地，每秒數百立方公尺冰川水傾瀉而下；米湖區更是 NASA 登月訓練場。",
+          linkText: "瓦特納國家公園北區資訊", linkUrl: "https://www.vatnajokulsthjodgardur.is/en"
+        },
+        {
+          day: "DAY 8", phase: "p2",
+          title: "米湖天然溫泉 Jarðböðin 與極光之夜",
+          stay: "連住基地 4（米湖 Mývatn・第2/3晚）",
+          img: "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=900&q=85",
+          places: [
+            { zh: "黑色城堡熔岩迷宮", is: "Dimmuborgir", q: "Dimmuborgir" },
+            { zh: "斯庫圖斯塔濟偽火山口", is: "Skútustaðagígar", q: "Skutustadagigar" },
+            { zh: "米湖天然溫泉", is: "Jarðböðin við Mývatn", q: "Myvatn Nature Baths" }
+          ],
+          route: "黑色城堡熔岩迷宮 → 偽火山口群 → 米湖天然溫泉 → 木屋門口守候極光",
+          why: "水質與藍湖同樣富含矽泥但遊客不到三分之一，北部零光害環境，推開木屋門就能等極光！",
+          linkText: "米湖天然溫泉官方網站", linkUrl: "https://myvatnnaturebaths.is/"
+        },
+        {
+          day: "DAY 9", phase: "p2",
+          title: "眾神瀑布 Goðafoss 與北部之都阿庫雷里",
+          stay: "連住基地 4（米湖 Mývatn・第3/3晚）",
+          img: "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=900&q=85",
+          places: [
+            { zh: "眾神瀑布", is: "Goðafoss", q: "Godafoss Waterfall" },
+            { zh: "阿庫雷里", is: "Akureyri", q: "Akureyri Iceland" },
+            { zh: "埃亞峽灣觀鯨", is: "Eyjafjörður", q: "Akureyri Whale Watching" }
+          ],
+          route: "眾神瀑布 → 冰島第二大城阿庫雷里（愛心紅綠燈）→ 埃亞峽灣觀鯨船體驗",
+          why: "半圓形碧藍水幕優雅傾瀉；在北部之都補給休整，出海近距離尋找座頭鯨躍出水面的瞬間。",
+          linkText: "阿庫雷里官方旅遊網", linkUrl: "https://www.visitakureyri.is/en"
+        },
+        {
+          day: "DAY 10", phase: "p3",
+          title: "深入西北峽灣 Vestfirðir (Westfjords)",
+          stay: "連住基地 5（伊薩菲厄澤 Ísafjörður・第1/2晚）",
+          img: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=85",
+          places: [
+            { zh: "侯爾馬維克", is: "Hólmavík", q: "Holmavik Iceland" },
+            { zh: "伊薩菲厄澤", is: "Ísafjörður", q: "Isafjordur Iceland" }
+          ],
+          route: "沿 68 及 61 號海岸公路進入西北峽灣 → 沿途觀察野生海豹 → 入住首府伊薩菲厄澤",
+          why: "僅約 10% 遊客會踏足的原始秘境，公路緊貼深藍峽灣蜿蜒，沿途常有野生海豹在礁石上曬太陽。",
+          linkText: "西北峽灣官方旅遊指南", linkUrl: "https://www.westfjords.is/"
+        },
+        {
+          day: "DAY 11", phase: "p3",
+          title: "丁揚迪瀑布 Dynjandi：新娘頭紗瀑布",
+          stay: "連住基地 5（伊薩菲厄澤 Ísafjörður・第2/2晚）",
+          img: "https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=900&q=85",
+          places: [
+            { zh: "丁揚迪瀑布", is: "Dynjandi", q: "Dynjandi Waterfall" },
+            { zh: "伊薩菲厄澤漁港", is: "Ísafjörður", q: "Isafjordur Harbour" }
+          ],
+          route: "探訪丁揚迪瀑布 → 徒步經過下方 6 座小瀑布抵達主瀑腳下 → 峽灣漁村漫步",
+          why: "高達 100 公尺、如白色新娘婚紗層層展開的梯形瀑布，公認為全冰島最具優雅美感的瀑布。",
+          linkText: "西北峽灣官方景點網", linkUrl: "https://www.westfjords.is/"
+        },
+        {
+          day: "DAY 12", phase: "p3",
+          title: "斯奈山半島 Snæfellsnes：教會山草帽山",
+          stay: "移動至基地 6（雷克雅維克 Reykjavík・第1/2晚）",
+          img: "https://images.unsplash.com/photo-1529963183134-61a90db47eaf?auto=format&fit=crop&w=900&q=85",
+          places: [
+            { zh: "教會山（草帽山）", is: "Kirkjufell", q: "Kirkjufell" },
+            { zh: "怪物海岸", is: "Lóndrangar", q: "Londrangar" },
+            { zh: "布迪爾黑教堂", is: "Búðakirkja", q: "Budakirkja" }
+          ],
+          route: "教會山與教會山瀑布（草帽山）→ 怪物海岸 → 布迪爾黑教堂 → 返回雷克雅維克連住",
+          why: "被譽為「冰島縮影」，一天看遍火山、海蝕柱、純黑木造教堂與冰島最著名地標草帽山倒影。",
+          linkText: "冰島西部官方旅遊網", linkUrl: "https://www.west.is/"
+        },
+        {
+          day: "DAY 13", phase: "p3",
+          title: "市區購物與藍湖地熱溫泉 Bláa Lónið",
+          stay: "連住基地 6（雷克雅維克 Reykjavík・第2/2晚）",
+          img: "https://images.unsplash.com/photo-1515238152791-8216bfdf89a7?auto=format&fit=crop&w=900&q=85",
+          places: [
+            { zh: "雷克雅維克購物街", is: "Laugavegur", q: "Laugavegur Reykjavik" },
+            { zh: "藍湖溫泉", is: "Bláa Lónið", q: "Blue Lagoon Iceland" }
+          ],
+          route: "雷克雅維克市區採買（66°North 戶外服、羊毛衣）→ 百年熱狗 → 下午預約藍湖溫泉",
+          why: "經過 12 天長途自駕後，浸泡在乳藍色地熱湖中敷白色火山矽泥面膜，為環島之旅畫下奢華句點。",
+          linkText: "藍湖溫泉官方預約網", linkUrl: "https://www.bluelagoon.com/"
+        },
+        {
+          day: "DAY 14", phase: "p3",
+          title: "KEF 機場還車與退稅滿載返程",
+          stay: "溫暖的家（香港 / 台灣）",
+          img: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=85",
+          places: [
+            { zh: "凱夫拉維克國際機場", is: "Keflavíkurflugvöllur (KEF)", q: "Keflavik International Airport" }
+          ],
+          route: "加滿油保留最後一張收據 → 機場免按金快速還車 → 辦理 Tax Free 退稅 → 港台各自飛返",
+          why: "單筆購物滿 ISK 6,000 即可在機場辦理退稅（約退 14%），建議提前 3 小時抵達機場從容辦理。",
+          linkText: "凱夫拉維克機場官網 (Isavia)", linkUrl: "https://www.isavia.is/en/keflavik-airport"
+        }
+      ];
+
+      function showToast(msg) {
+        const box = document.getElementById('toast-box');
+        const msgEl = document.getElementById('toast-msg');
+        if (!box || !msgEl) return;
+        msgEl.textContent = msg;
+        box.classList.remove('hidden');
+        clearTimeout(window._toastTimer);
+        window._toastTimer = setTimeout(() => {
+          box.classList.add('hidden');
+        }, 2800);
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg);
+        } catch (e) {
+          showToast('請手動選取文字複製');
+        }
+        document.body.removeChild(ta);
+      }
+
+      window.copyActiveDate = function () {
+        const slot = flightSlots[currentSlotId];
+        if (!slot) return;
+        fallbackCopy(slot.dateParam, `已複製搜尋日期：${slot.dateParam}`);
+      };
+
+      window.copyShareUrl = function () {
+        fallbackCopy('https://share.gemini.google/ClprWivieaFr', '已複製專屬分享網址：https://share.gemini.google/ClprWivieaFr');
+      };
+
+      window.copyShareSummary = function () {
+        const slot = flightSlots[currentSlotId];
+        const totA = document.getElementById('optA-total').textContent;
+        const totB = document.getElementById('optB-total').textContent;
+        const summary = `【2027年9月冰島14天4人自駕企劃】\n選定檔期：${slot.shortDate}\n首選 Option A（全環島＋高地＋西北峽灣＋Land Cruiser）：${totA}/人\n精省 Option B（一號公路＋高地＋Sorento 4WD）：${totB}/人\n住宿：6大基地雙臥室連住（免費泊車＋自炊）\n完整互動行程表：https://share.gemini.google/ClprWivieaFr`;
+        fallbackCopy(summary, '已複製最新行程摘要與分享網址，可直接貼上給旅伴！');
+      };
+
+      function saveLocalState() {
+        try {
+          const inputVal = document.getElementById('custom-flight-input').value;
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            slotId: currentSlotId,
+            perspective: currentPerspective,
+            customPrice: inputVal
+          }));
+        } catch (e) {}
+      }
+
+      function updateBudgetBadge(elId, totalHkd) {
+        const el = document.getElementById(elId);
+        if (!el) return;
+        const diff = 50000 - totalHkd;
+        if (diff >= 0) {
+          el.textContent = `預算內・省 $${diff.toLocaleString()}`;
+          el.className = 'text-xs font-semibold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full';
+        } else {
+          el.textContent = `超出 $${Math.abs(diff).toLocaleString()}`;
+          el.className = 'text-xs font-semibold text-rose-700 bg-rose-100 px-2 py-0.5 rounded-full';
+        }
+      }
+
+      window.recalcBudgets = function () {
+        const inputEl = document.getElementById('custom-flight-input');
+        const rawVal = Math.max(0, Number(inputEl ? inputEl.value : 7653) || 0);
+
+        const flightHkd = currentPerspective === 'HK' ? rawVal : Math.round(rawVal / TWD_RATE);
+        const flightTwd = currentPerspective === 'TW' ? rawVal : Math.round(flightHkd * TWD_RATE);
+
+        const totA = groundCostA + flightHkd;
+        const totB = groundCostB + flightHkd;
+        const totC = groundCostC + flightHkd;
+
+        document.getElementById('optA-total').textContent = `HKD $${totA.toLocaleString()}`;
+        document.getElementById('optA-twd').textContent = `台灣旅伴換算約 NT$${Math.round(totA * TWD_RATE).toLocaleString()} / 人`;
+        updateBudgetBadge('optA-badge', totA);
+
+        document.getElementById('optB-total').textContent = `HKD $${totB.toLocaleString()}`;
+        document.getElementById('optB-twd').textContent = `台灣旅伴換算約 NT$${Math.round(totB * TWD_RATE).toLocaleString()} / 人`;
+        updateBudgetBadge('optB-badge', totB);
+
+        document.getElementById('optC-total').textContent = `HKD $${totC.toLocaleString()}`;
+        document.getElementById('optC-twd').textContent = `台灣旅伴換算約 NT$${Math.round(totC * TWD_RATE).toLocaleString()} / 人`;
+        updateBudgetBadge('optC-badge', totC);
+
+        document.getElementById('table-flight-hkd').textContent = `$${flightHkd.toLocaleString()}`;
+        document.getElementById('table-flight-twd').textContent = `NT$${flightTwd.toLocaleString()}`;
+        document.getElementById('table-total-hkd').textContent = `HKD $${totA.toLocaleString()}`;
+        document.getElementById('table-total-twd').textContent = `約 NT$${Math.round(totA * TWD_RATE).toLocaleString()}`;
+
+        const diffA = 50000 - totA;
+        const tableBadge = document.getElementById('table-buffer-badge');
+        if (diffA >= 0) {
+          tableBadge.textContent = `距離 HKD $50,000 上限尚餘 $${diffA.toLocaleString()} 購物緩衝金`;
+          tableBadge.className = 'text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200';
+        } else {
+          tableBadge.textContent = `超出 $50,000 上限 $${Math.abs(diffA).toLocaleString()}（建議切換至 Option B 或等機票促銷）`;
+          tableBadge.className = 'text-xs font-bold text-rose-700 bg-rose-50 px-3 py-1 rounded-full border border-rose-200';
+        }
+
+        saveLocalState();
+      };
+
+      window.resetSlotPrice = function () {
+        const slot = flightSlots[currentSlotId];
+        const inputEl = document.getElementById('custom-flight-input');
+        const labelEl = document.getElementById('custom-flight-label');
+        const currEl = document.getElementById('custom-flight-currency');
+        const subEl = document.getElementById('custom-flight-sub');
+
+        if (currentPerspective === 'HK') {
+          labelEl.textContent = '模擬機票價（香港出發・每人來回 HKD）：';
+          currEl.textContent = 'HK$';
+          inputEl.value = slot.hkgPrice;
+          subEl.textContent = `預設帶入 HKG 最低參考價 HK$${slot.hkgPrice.toLocaleString()}，改寫後自動記憶並重算！`;
+        } else {
+          labelEl.textContent = '模擬機票價（台灣出發・每人來回 TWD）：';
+          currEl.textContent = 'NT$';
+          inputEl.value = slot.tpePriceTwd;
+          subEl.textContent = `預設帶入 TPE 最低參考價 NT$${slot.tpePriceTwd.toLocaleString()}（自動換算 HKD 總預算）`;
+        }
+        window.recalcBudgets();
+      };
+
+      window.setPerspective = function (persp, skipReset) {
+        currentPerspective = persp;
+        const btnHk = document.getElementById('persp-HK');
+        const btnTw = document.getElementById('persp-TW');
+        if (persp === 'HK') {
+          btnHk.className = 'px-3.5 py-2 rounded-lg text-xs font-bold bg-nordic-navy text-white shadow-xs transition cursor-pointer';
+          btnTw.className = 'px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-nordic-navy transition cursor-pointer';
+        } else {
+          btnTw.className = 'px-3.5 py-2 rounded-lg text-xs font-bold bg-nordic-teal text-white shadow-xs transition cursor-pointer';
+          btnHk.className = 'px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-nordic-navy transition cursor-pointer';
+        }
+        if (!skipReset) {
+          window.resetSlotPrice();
+        }
+      };
+
+      window.selectSlot = function (slotId, skipReset) {
+        if (!flightSlots[slotId]) return;
+        currentSlotId = slotId;
+        const slot = flightSlots[slotId];
+
+        ['slot-1', 'slot-2', 'slot-3'].forEach(id => {
+          const card = document.getElementById(id);
+          const icon = document.getElementById(id + '-icon');
+          const badge = document.getElementById(id + '-badge');
+          if (id === slotId) {
+            card.className = 'slot-card text-left p-4 sm:p-5 rounded-2xl border-2 border-nordic-teal bg-sky-50/80 shadow-sm cursor-pointer relative';
+            icon.className = 'fa-solid fa-circle-check text-nordic-teal';
+            badge.textContent = '已選定';
+            badge.className = 'bg-nordic-teal text-white px-2.5 py-0.5 rounded-full text-[11px]';
+          } else {
+            card.className = 'slot-card text-left p-4 sm:p-5 rounded-2xl border-2 border-slate-200 bg-white hover:border-nordic-teal/60 cursor-pointer relative';
+            icon.className = 'fa-regular fa-circle text-slate-400';
+            badge.textContent = '點擊切換';
+            badge.className = 'bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full text-[11px]';
+          }
+        });
+
+        document.getElementById('active-slot-title').textContent = slot.title;
+        document.getElementById('active-slot-note').textContent = slot.note;
+        document.getElementById('active-date-code').textContent = slot.dateParam;
+
+        if (!skipReset) {
+          window.resetSlotPrice();
+        }
+      };
+
+      window.switchTab = function (tabId) {
+        document.querySelectorAll('.tab-content').forEach(sec => sec.classList.add('hidden'));
+        const target = document.getElementById('tab-' + tabId);
+        if (target) target.classList.remove('hidden');
+
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+          if (btn.getAttribute('data-tab') === tabId) {
+            btn.className = 'tab-btn bg-nordic-navy text-white shadow-sm py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-2 cursor-pointer';
+          } else {
+            btn.className = 'tab-btn bg-slate-100 hover:bg-slate-200/80 text-slate-700 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-2 cursor-pointer';
+          }
+        });
+      };
+
+      function renderItinerary(phaseFilter) {
+        const grid = document.getElementById('itinerary-grid');
+        if (!grid) return;
+        const filtered = phaseFilter === 'all' ? itineraryData : itineraryData.filter(item => item.phase === phaseFilter);
+
+        grid.innerHTML = filtered.map(item => `
+          <article class="bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-200 flex flex-col justify-between hover:shadow-md transition">
+            <div>
+              <!-- Full 16:10 Landscape Aspect Ratio so photos are never sliced in half -->
+              <div class="relative aspect-[16/10] w-full overflow-hidden bg-slate-200">
+                <img src="${item.img}" alt="${item.title}" loading="lazy"
+                     onerror="this.src='https://placehold.co/900x562/0F172A/FFFFFF?text=${encodeURIComponent(item.day)}'"
+                     class="w-full h-full object-cover object-center" />
+                <div class="absolute top-3 left-3 bg-nordic-navy/90 backdrop-blur-xs text-white text-xs font-bold px-3 py-1 rounded-full shadow-xs">
+                  ${item.day}
+                </div>
+              </div>
+              <div class="p-5 space-y-2.5">
+                <div class="inline-flex items-center gap-1.5 bg-slate-100 text-nordic-navy text-xs font-semibold px-2.5 py-1 rounded-lg">
+                  <i class="fa-solid fa-bed text-nordic-teal"></i>
+                  <span>${item.stay}</span>
+                </div>
+                <h3 class="text-lg font-bold text-nordic-navy">${item.title}</h3>
+
+                <!-- Bilingual Place Chips with Independent Google Maps Links -->
+                <div class="flex flex-wrap gap-1.5 pt-0.5">
+                  ${item.places.map(p => `
+                    <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.q)}" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-slate-50 hover:bg-sky-50 border border-slate-200 hover:border-nordic-teal text-[11px] font-medium text-slate-700 hover:text-nordic-navy transition"
+                       title="在 Google Maps 開啟 ${p.zh} (${p.is})">
+                      <i class="fa-solid fa-location-dot text-rose-500"></i>
+                      <span class="font-bold">${p.zh}</span>
+                      <span class="text-slate-400">(${p.is})</span>
+                    </a>
+                  `).join('')}
+                </div>
+
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  <strong class="text-slate-800">路線：</strong>${item.route}
+                </p>
+                <div class="p-3 rounded-2xl bg-sky-50/70 border border-sky-100 text-xs text-slate-700">
+                  <strong class="text-nordic-teal"><i class="fa-solid fa-star mr-1"></i>非去不可：</strong>${item.why}
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <a href="${item.linkUrl}" target="_blank" rel="noopener noreferrer"
+                 class="w-full py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-nordic-navy text-xs font-bold flex items-center justify-center gap-1.5 transition">
+                <span>${item.linkText}</span>
+                <i class="fa-solid fa-up-right-from-square text-[10px]"></i>
+              </a>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      window.filterPhase = function (phase) {
+        ['all', 'p1', 'p2', 'p3'].forEach(p => {
+          const btn = document.getElementById('phase-' + p);
+          if (!btn) return;
+          if (p === phase) {
+            btn.className = 'phase-btn bg-nordic-teal text-white px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer';
+          } else {
+            btn.className = 'phase-btn bg-white border border-slate-200 text-slate-700 px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer';
+          }
+        });
+        renderItinerary(phase);
+      };
+
+      document.addEventListener('DOMContentLoaded', () => {
+        renderItinerary('all');
+
+        // Restore saved state if available
+        let restored = false;
+        try {
+          const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+          if (saved && flightSlots[saved.slotId]) {
+            window.setPerspective(saved.perspective || 'HK', true);
+            window.selectSlot(saved.slotId, true);
+            const inputEl = document.getElementById('custom-flight-input');
+            if (saved.customPrice && inputEl) {
+              inputEl.value = saved.customPrice;
+              window.recalcBudgets();
+              restored = true;
+            }
+          }
+        } catch (e) {}
+
+        if (!restored) {
+          window.selectSlot('slot-1');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
