@@ -1626,7 +1626,7 @@
           img: "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=900&q=85",
           places: [
             { zh: "塞里雅蘭瀑布", is: "Seljalandsfoss", q: "Seljalandsfoss", img: "https://fw-development.ams3.cdn.digitaloceanspaces.com/nopCommerce/images/thumbs/0401705_seljalandsfoss_331.jpeg" },
-            { zh: "斯科加爾瀑布", is: "Skógafoss", q: "Skogafoss", img: "https://static.displate.com/784x560/displate/2019-01-02/e23a641b18822c3d7b45de1ae9ce08e0_c969de6670b030730dfdd69c62a5585f.webp" },
+            { zh: "斯科加爾瀑布", is: "Skógafoss", q: "Skogafoss", img: "https://www.icelandcars.is/assets/img/blog/240/skogafoss-visit.jpg" },
             { zh: "迪霍拉里海岬", is: "Dyrhólaey", q: "Dyrholaey", img: "https://viatioga.nl/dynamic/img/ijsland/dyrholaey.1504.7569.jpg" },
             { zh: "維克黑沙灘", is: "Reynisfjara", q: "Reynisfjara Black Sand Beach", img: "https://wrld-wa-ec1-prod.b-cdn.net/accounts/2b137ddee15708bcd5ac0140e16437d7/trips/2024-09-30/704288/4ie60d4t0uhf-shutterstock-546758608.jpg?width=640&height=640" },
             { zh: "校車咖啡", is: "Skool Beans", q: "Skool Beans Vik", img: "https://bestthingstodoin.city/wp-content/uploads/2025/05/Skool-Beans-Coffee-Bus-Vik-4.jpg" },
@@ -1714,7 +1714,7 @@
           stay: "連住基地 4（米湖 Mývatn・第3/3晚）",
           img: "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=900&q=85",
           places: [
-            { zh: "眾神瀑布", is: "Goðafoss", q: "Godafoss Waterfall", img: "https://img.myloview.se/vaggdekor/incredible-frosty-morning-and-sunrise-at-the-most-famous-place-of-golden-ring-of-iceland-godafoss-waterfall-near-akureyri-in-the-icelandic-highlands-europe-popular-tourist-attraction-postcard-400-192834757.jpg" },
+            { zh: "眾神瀑布", is: "Goðafoss", q: "Godafoss Waterfall", img: "https://pohcdn.com/sites/default/files/styles/paragraph__hero_banner__hb_image__1880bp/public/hero_banner/Godafoss.jpg" },
             { zh: "阿庫雷里", is: "Akureyri", q: "Akureyri Iceland", img: "https://visaboards.com/wp-content/uploads/2025/11/Akureyri-in-Iceland-visaboards-1024x536.webp" },
             { zh: "埃亞峽灣觀鯨", is: "Eyjafjörður", q: "Akureyri Whale Watching", img: "https://cruiseports.co/wp-content/uploads/2026/09/akureyri-eyjafjordur-whale.webp" },
             { zh: "森林潟湖", is: "Forest Lagoon", q: "Forest Lagoon Akureyri", img: "https://gti.images.tshiftcdn.com/914927/x/0/forest-lagoon-2?ixlib=php-3.3.0&w=883" },
@@ -1772,7 +1772,7 @@
           img: "https://images.unsplash.com/photo-1515238152791-8216bfdf89a7?auto=format&fit=crop&w=900&q=85",
           places: [
             { zh: "雷克雅維克購物街", is: "Laugavegur", q: "Laugavegur Reykjavik", img: "https://viatioga.nl/dynamic/img/ijsland/ijsland-reykjavik-laugavegur.6.b958.jpg" },
-            { zh: "藍湖溫泉", is: "Bláa Lónið", q: "Blue Lagoon Iceland", img: "https://www.paxnews.com/storage/app/uploads/public/674/097/791/thumb_143087_500_375_0_0_crop.jpeg" },
+            { zh: "藍湖溫泉", is: "Bláa Lónið", q: "Blue Lagoon Iceland", img: "https://images.squarespace-cdn.com/content/v1/56c67bb8e32140d11f7df117/1461689512443-8JGR9BBSZ98DK4FG4M7B/Blue+Lagoon.jpg?format=1500w" },
             { zh: "天空潟湖", is: "Sky Lagoon", q: "Sky Lagoon Reykjavik", img: "https://gti.images.tshiftcdn.com/881671/x/0/?crop=1.91%3A1&fit=crop&width=1200" },
             { zh: "魚公司餐廳", is: "Fiskfélagið", q: "Fiskfelagid Reykjavik", img: "https://www.centerhotels.com/storage/app/media/Whats%20on/Fiskf%C3%A9lagi%C3%B0.png" },
             { zh: "Tides 餐廳", is: "Tides", q: "Tides Restaurant Reykjavik Edition", img: "https://www.travelbeyond.se/media/j0wpn3bt/lr_the_reykjavik_edition_tides.jpg?rmode=crop&ranchor=center&width=1600&height=900&quality=90&upscale=true&rnd=639141066012970000" },
@@ -2066,11 +2066,6 @@
           el.classList.toggle('bg-white/40', i !== cur);
         });
       };
-      setInterval(() => {
-        document.querySelectorAll('.day-slide').forEach(el => {
-          if (el.dataset.idx === '0' && el.offsetParent !== null) window.slideDay(el.dataset.day, 1);
-        });
-      }, 5000);
 
       window.switchTab = function (tabId) {
         document.querySelectorAll('.tab-content').forEach(sec => sec.classList.add('hidden'));
