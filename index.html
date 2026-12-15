@@ -51,6 +51,12 @@
     .slot-card:hover {
       transform: translateY(-2px);
     }
+    .option-card {
+      transition: all 0.2s ease;
+    }
+    .option-card:hover {
+      transform: translateY(-2px);
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-nordic-teal selection:text-white">
@@ -547,10 +553,11 @@
         </div>
       </div>
 
-      <!-- 3 Option Cards (Dynamically Updated) -->
+      <!-- 3 Option Cards (Click whole card to switch budget table & highlight border, no extra button) -->
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <!-- Option A -->
-        <div class="bg-white rounded-3xl shadow-md border-2 border-nordic-emerald flex flex-col justify-between overflow-hidden">
+        <div role="button" tabindex="0" id="option-card-A" onclick="window.selectBudgetOption('A')"
+             class="option-card bg-white rounded-3xl shadow-md border-2 border-nordic-emerald flex flex-col justify-between overflow-hidden cursor-pointer">
           <div class="bg-nordic-emerald text-white text-xs font-bold py-1.5 text-center">
             ★ 首選推薦・全環島＋高地＋西北峽灣 ★
           </div>
@@ -576,14 +583,15 @@
             </ul>
           </div>
           <div class="px-6 pb-6">
-            <button type="button" onclick="window.switchTab('stays-car')" class="w-full py-2.5 px-4 rounded-xl bg-nordic-navy hover:bg-slate-800 text-white text-xs sm:text-sm font-semibold transition cursor-pointer">
+            <button type="button" onclick="event.stopPropagation(); window.switchTab('stays-car')" class="w-full py-2.5 px-4 rounded-xl bg-nordic-navy hover:bg-slate-800 text-white text-xs sm:text-sm font-semibold transition cursor-pointer">
               查看 6 大連住基地與越野車詳情 →
             </button>
           </div>
         </div>
 
         <!-- Option B -->
-        <div class="bg-white rounded-3xl shadow-sm border border-slate-200 flex flex-col justify-between overflow-hidden">
+        <div role="button" tabindex="0" id="option-card-B" onclick="window.selectBudgetOption('B')"
+             class="option-card bg-white rounded-3xl shadow-sm border border-slate-200 hover:border-nordic-teal/60 flex flex-col justify-between overflow-hidden cursor-pointer">
           <div class="bg-nordic-teal text-white text-xs font-bold py-1.5 text-center">
             高性價比精省版・車程更輕鬆
           </div>
@@ -609,14 +617,15 @@
             </ul>
           </div>
           <div class="px-6 pb-6">
-            <button type="button" onclick="window.switchTab('itinerary')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-nordic-navy text-xs sm:text-sm font-semibold transition cursor-pointer">
+            <button type="button" onclick="event.stopPropagation(); window.switchTab('itinerary')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-nordic-navy text-xs sm:text-sm font-semibold transition cursor-pointer">
               查看每日行程與景點介紹 →
             </button>
           </div>
         </div>
 
         <!-- Option C -->
-        <div class="bg-white rounded-3xl shadow-sm border border-slate-200 flex flex-col justify-between overflow-hidden">
+        <div role="button" tabindex="0" id="option-card-C" onclick="window.selectBudgetOption('C')"
+             class="option-card bg-white rounded-3xl shadow-sm border border-slate-200 hover:border-nordic-clay/60 flex flex-col justify-between overflow-hidden cursor-pointer">
           <div class="bg-nordic-clay text-white text-xs font-bold py-1.5 text-center">
             全體驗升級版・雙溫泉＋冰川全包
           </div>
@@ -642,81 +651,253 @@
             </ul>
           </div>
           <div class="px-6 pb-6">
-            <button type="button" onclick="window.switchTab('prep')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-nordic-navy text-xs sm:text-sm font-semibold transition cursor-pointer">
+            <button type="button" onclick="event.stopPropagation(); window.switchTab('prep')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-nordic-navy text-xs sm:text-sm font-semibold transition cursor-pointer">
               查看港台證件與香港保險提醒 →
             </button>
           </div>
         </div>
       </div>
 
-      <!-- Transparent Budget Breakdown Table -->
-      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-          <h3 class="text-lg sm:text-xl font-bold text-nordic-navy">Option A 人均費用透明明細表（隨上方選定機票價即時更新）</h3>
-          <span id="table-buffer-badge" class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
-            距離 HKD $50,000 上限尚餘 $5,547 購物緩衝金
-          </span>
+      <!-- Transparent Budget Breakdown Tables for Option A, B, C -->
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 border-b border-slate-200 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-nordic-teal">DETAILED PER-PERSON COST BREAKDOWN</span>
+            <h3 class="text-lg sm:text-xl font-bold text-nordic-navy mt-0.5">三方案獨立人均費用透明明細表（點擊上方卡片或下方按鈕切換）</h3>
+          </div>
+          <div class="flex flex-wrap items-center gap-1.5 bg-slate-100 p-1.5 rounded-xl border border-slate-200 self-start lg:self-center">
+            <button type="button" onclick="window.selectBudgetOption('A')" id="budget-tab-A"
+                    class="px-3.5 py-2 rounded-lg text-xs font-bold bg-emerald-600 text-white shadow-xs transition cursor-pointer">
+              Option A 經典全環島＋高地深度版
+            </button>
+            <button type="button" onclick="window.selectBudgetOption('B')" id="budget-tab-B"
+                    class="px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-nordic-navy transition cursor-pointer">
+              Option B 精省預算・一號公路＋高地版
+            </button>
+            <button type="button" onclick="window.selectBudgetOption('C')" id="budget-tab-C"
+                    class="px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-nordic-navy transition cursor-pointer">
+              Option C 舒適升級・雙溫泉全體驗版
+            </button>
+          </div>
         </div>
-        <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse text-xs sm:text-sm">
-            <thead>
-              <tr class="bg-slate-100 text-nordic-navy border-b border-slate-200">
-                <th class="py-3 px-4 font-bold rounded-tl-xl">開支項目</th>
-                <th class="py-3 px-4 font-bold">4人分攤計算方式</th>
-                <th class="py-3 px-4 font-bold text-right">人均 (HKD)</th>
-                <th class="py-3 px-4 font-bold text-right rounded-tr-xl">台灣約 (TWD)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-100 text-slate-700">
-              <tr>
-                <td class="py-3 px-4 font-semibold">1. 國際來回機票（每人獨立）</td>
-                <td class="py-3 px-4">HKG / TPE 往返 KEF（1轉機聯程票，含23kg托運行李）</td>
-                <td id="table-flight-hkd" class="py-3 px-4 text-right font-semibold text-nordic-teal">$7,653</td>
-                <td id="table-flight-twd" class="py-3 px-4 text-right text-slate-500">NT$31,530</td>
-              </tr>
-              <tr>
-                <td class="py-3 px-4 font-semibold">2. 13晚雙臥室住宿</td>
-                <td class="py-3 px-4">6大基地整套2房木屋/公寓（包免費泊車、全套廚房，每晚約 $3,900 ÷ 4人）</td>
-                <td class="py-3 px-4 text-right font-semibold">$12,700</td>
-                <td class="py-3 px-4 text-right text-slate-500">NT$52,324</td>
-              </tr>
-              <tr>
-                <td class="py-3 px-4 font-semibold">3. 14天真越野車連全險</td>
-                <td class="py-3 px-4">Lotus Toyota Land Cruiser 連白金零自負額免按金（約 $27,600 ÷ 4人）</td>
-                <td class="py-3 px-4 text-right font-semibold">$6,900</td>
-                <td class="py-3 px-4 text-right text-slate-500">NT$28,428</td>
-              </tr>
-              <tr>
-                <td class="py-3 px-4 font-semibold">4. 油費＋隧道停車費</td>
-                <td class="py-3 px-4">全環島約 2,900 公里油資（約 $6,400 ÷ 4人）＋ Parka 景點停車費</td>
-                <td class="py-3 px-4 text-right font-semibold">$1,850</td>
-                <td class="py-3 px-4 text-right text-slate-500">NT$7,622</td>
-              </tr>
-              <tr>
-                <td class="py-3 px-4 font-semibold">5. 超市自炊＋精選餐廳</td>
-                <td class="py-3 px-4">12天早午晚餐超市自煮（約 $2,900）＋ 2-3次必吃地道餐廳（約 $1,100）</td>
-                <td class="py-3 px-4 text-right font-semibold">$4,000</td>
-                <td class="py-3 px-4 text-right text-slate-500">NT$16,480</td>
-              </tr>
-              <tr>
-                <td class="py-3 px-4 font-semibold">6. 冰川健行＋溫泉門票</td>
-                <td class="py-3 px-4">斯卡夫塔山冰川健行（$1,150）＋ 米湖/藍湖溫泉（$1,300）＋ 觀鯨（$950）</td>
-                <td class="py-3 px-4 text-right font-semibold">$3,400</td>
-                <td class="py-3 px-4 text-right text-slate-500">NT$14,008</td>
-              </tr>
-              <tr>
-                <td class="py-3 px-4 font-semibold">7. eSIM上網與香港旅遊保險</td>
-                <td class="py-3 px-4">15天歐洲 eSIM ＋ 涵蓋冰川健行與租車墊底費之綜合旅遊保</td>
-                <td class="py-3 px-4 text-right font-semibold">$950</td>
-                <td class="py-3 px-4 text-right text-slate-500">NT$3,914</td>
-              </tr>
-              <tr class="bg-emerald-50 font-bold text-nordic-navy">
-                <td class="py-3.5 px-4 rounded-bl-xl" colspan="2">Option A 即時試算人均總花費（目標鎖定 HKD $50,000 以內）</td>
-                <td id="table-total-hkd" class="py-3.5 px-4 text-right text-emerald-700 text-base">HKD $44,453</td>
-                <td id="table-total-twd" class="py-3.5 px-4 text-right text-slate-600 rounded-br-xl">約 NT$183,146</td>
-              </tr>
-            </tbody>
-          </table>
+
+        <!-- Option A Breakdown Panel -->
+        <div id="budget-panel-A" class="budget-panel space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div class="text-xs sm:text-sm text-slate-600">
+              <strong class="text-nordic-navy">Option A 特色：</strong>6大基地連住2–3晚（12晚連住、整趟僅收拾4次行李）・Toyota Land Cruiser 真越野車（F208高地＋西北峽灣＋斯奈山）・冰川健行＋米湖溫泉＋觀鯨＋2次精選餐廳。
+            </div>
+            <span id="table-buffer-badge-A" class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 shrink-0">
+              距離 HKD $50,000 上限尚餘 $5,547 購物緩衝金
+            </span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-slate-100 text-nordic-navy border-b border-slate-200">
+                  <th class="py-3 px-4 font-bold rounded-tl-xl">開支項目</th>
+                  <th class="py-3 px-4 font-bold">4人分攤計算方式</th>
+                  <th class="py-3 px-4 font-bold text-right">人均 (HKD)</th>
+                  <th class="py-3 px-4 font-bold text-right rounded-tr-xl">台灣約 (TWD)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 text-slate-700">
+                <tr>
+                  <td class="py-3 px-4 font-semibold">1. 國際來回機票（每人獨立）</td>
+                  <td class="py-3 px-4">HKG / TPE 往返 KEF（1轉機聯程票，含23kg托運行李）</td>
+                  <td id="table-flight-hkd-A" class="py-3 px-4 text-right font-semibold text-nordic-teal">$7,653</td>
+                  <td id="table-flight-twd-A" class="py-3 px-4 text-right text-slate-500">NT$31,530</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">2. 13晚雙臥室住宿</td>
+                  <td class="py-3 px-4">6大基地整套2房木屋/公寓（包免費泊車、全套廚房，每晚約 $3,900 ÷ 4人）</td>
+                  <td class="py-3 px-4 text-right font-semibold">$12,700</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$52,324</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">3. 14天真越野車連全險</td>
+                  <td class="py-3 px-4">Lotus Toyota Land Cruiser 連白金零自負額免按金（約 $27,600 ÷ 4人）</td>
+                  <td class="py-3 px-4 text-right font-semibold">$6,900</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$28,428</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">4. 油費＋隧道停車費</td>
+                  <td class="py-3 px-4">全環島約 2,900 公里油資（約 $6,400 ÷ 4人）＋ Parka 景點停車費</td>
+                  <td class="py-3 px-4 text-right font-semibold">$1,850</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$7,622</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">5. 超市自炊＋精選餐廳</td>
+                  <td class="py-3 px-4">12天早午晚餐超市自煮（約 $2,900）＋ 2次必吃地道餐廳（約 $1,100）</td>
+                  <td class="py-3 px-4 text-right font-semibold">$4,000</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$16,480</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">6. 冰川健行＋溫泉與觀鯨門票</td>
+                  <td class="py-3 px-4">斯卡夫塔山冰川健行（$1,150）＋ 米湖溫泉（$1,300）＋ 觀鯨（$950）</td>
+                  <td class="py-3 px-4 text-right font-semibold">$3,400</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$14,008</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">7. eSIM上網與香港旅遊保險</td>
+                  <td class="py-3 px-4">15天歐洲 eSIM ＋ 涵蓋冰川健行與租車墊底費之綜合旅遊保</td>
+                  <td class="py-3 px-4 text-right font-semibold">$950</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$3,914</td>
+                </tr>
+                <tr class="bg-emerald-50 font-bold text-nordic-navy">
+                  <td class="py-3.5 px-4 rounded-bl-xl" colspan="2">Option A 即時試算人均總花費（目標鎖定 HKD $50,000 以內）</td>
+                  <td id="table-total-hkd-A" class="py-3.5 px-4 text-right text-emerald-700 text-base">HKD $44,453</td>
+                  <td id="table-total-twd-A" class="py-3.5 px-4 text-right text-slate-600 rounded-br-xl">約 NT$183,146</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Option B Breakdown Panel -->
+        <div id="budget-panel-B" class="budget-panel hidden space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div class="text-xs sm:text-sm text-slate-600">
+              <strong class="text-nordic-navy">Option B 特色：</strong>精簡為 5 大基地（斯奈山連住2晚，捨棄西北峽灣少開約600km）・Kia Sorento / Santa Fe 4WD（零自負額免按金）・全程超市自炊＋百年熱狗・米湖溫泉＋冰河湖船遊。
+            </div>
+            <span id="table-buffer-badge-B" class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 shrink-0">
+              距離 HKD $50,000 上限尚餘 $12,247 購物緩衝金
+            </span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-sky-50 text-nordic-navy border-b border-sky-200">
+                  <th class="py-3 px-4 font-bold rounded-tl-xl">開支項目</th>
+                  <th class="py-3 px-4 font-bold">4人分攤計算方式（精省版）</th>
+                  <th class="py-3 px-4 font-bold text-right">人均 (HKD)</th>
+                  <th class="py-3 px-4 font-bold text-right rounded-tr-xl">台灣約 (TWD)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 text-slate-700">
+                <tr>
+                  <td class="py-3 px-4 font-semibold">1. 國際來回機票（每人獨立）</td>
+                  <td class="py-3 px-4">HKG / TPE 往返 KEF（1轉機聯程票，含23kg托運行李）</td>
+                  <td id="table-flight-hkd-B" class="py-3 px-4 text-right font-semibold text-nordic-teal">$7,653</td>
+                  <td id="table-flight-twd-B" class="py-3 px-4 text-right text-slate-500">NT$31,530</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">2. 13晚雙臥室住宿</td>
+                  <td class="py-3 px-4">5大基地整套2房木屋/公寓（包免費泊車、全套廚房，每晚約 $3,350 ÷ 4人）</td>
+                  <td class="py-3 px-4 text-right font-semibold">$10,900</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$44,908</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">3. 14天 4WD 真越野車連全險</td>
+                  <td class="py-3 px-4">Kia Sorento / Santa Fe 4WD 連零自負額免按金（約 $23,600 ÷ 4人）</td>
+                  <td class="py-3 px-4 text-right font-semibold">$5,900</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$24,308</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">4. 油費＋隧道停車費</td>
+                  <td class="py-3 px-4">捨棄西北峽灣後約 2,300 公里油資（約 $5,200 ÷ 4人）＋ Parka 景點停車費</td>
+                  <td class="py-3 px-4 text-right font-semibold">$1,500</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$6,180</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">5. 全程超市自炊＋百年熱狗</td>
+                  <td class="py-3 px-4">早午晚餐超市自煮為主＋百年熱狗小吃（精簡餐廳外食開支）</td>
+                  <td class="py-3 px-4 text-right font-semibold">$3,100</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$12,772</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">6. 精選門票體驗</td>
+                  <td class="py-3 px-4">米湖天然溫泉（$1,300）＋ 傑古沙龍冰河湖兩棲船遊（$1,450）</td>
+                  <td class="py-3 px-4 text-right font-semibold">$2,750</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$11,330</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">7. eSIM上網與香港旅遊保險</td>
+                  <td class="py-3 px-4">15天歐洲 eSIM ＋ 涵蓋自駕租車墊底費之綜合旅遊保</td>
+                  <td class="py-3 px-4 text-right font-semibold">$950</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$3,914</td>
+                </tr>
+                <tr class="bg-sky-50 font-bold text-nordic-navy">
+                  <td class="py-3.5 px-4 rounded-bl-xl" colspan="2">Option B 即時試算人均總花費（高性價比精省版・車程更輕鬆）</td>
+                  <td id="table-total-hkd-B" class="py-3.5 px-4 text-right text-nordic-teal text-base">HKD $37,753</td>
+                  <td id="table-total-twd-B" class="py-3.5 px-4 text-right text-slate-600 rounded-br-xl">約 NT$155,542</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Option C Breakdown Panel -->
+        <div id="budget-panel-C" class="budget-panel hidden space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div class="text-xs sm:text-sm text-slate-600">
+              <strong class="text-nordic-navy">Option C 特色：</strong>全環島＋高地＋西北峽灣＋斯奈山・Toyota Land Cruiser（白金全險＋車載Wi-Fi）・雙臥室木屋自炊＋3次必試餐廳（赫本小龍蝦、溫室番茄農場、百年熱狗）・冰川健行＋藍湖＆米湖雙溫泉＋觀鯨。
+            </div>
+            <span id="table-buffer-badge-C" class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 shrink-0">
+              距離 HKD $50,000 上限尚餘 $1,247 購物緩衝金
+            </span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-amber-50 text-nordic-navy border-b border-amber-200">
+                  <th class="py-3 px-4 font-bold rounded-tl-xl">開支項目</th>
+                  <th class="py-3 px-4 font-bold">4人分攤計算方式（舒適升級版）</th>
+                  <th class="py-3 px-4 font-bold text-right">人均 (HKD)</th>
+                  <th class="py-3 px-4 font-bold text-right rounded-tr-xl">台灣約 (TWD)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 text-slate-700">
+                <tr>
+                  <td class="py-3 px-4 font-semibold">1. 國際來回機票（每人獨立）</td>
+                  <td class="py-3 px-4">HKG / TPE 往返 KEF（1轉機聯程票，含23kg托運行李）</td>
+                  <td id="table-flight-hkd-C" class="py-3 px-4 text-right font-semibold text-nordic-teal">$7,653</td>
+                  <td id="table-flight-twd-C" class="py-3 px-4 text-right text-slate-500">NT$31,530</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">2. 13晚雙臥室住宿</td>
+                  <td class="py-3 px-4">6大基地精選景觀木屋/公寓（包免費泊車、全套廚房，每晚約 $3,900 ÷ 4人）</td>
+                  <td class="py-3 px-4 text-right font-semibold">$12,700</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$52,324</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">3. 14天真越野車連全險</td>
+                  <td class="py-3 px-4">Lotus Toyota Land Cruiser 連白金零自負額免按金＋車載Wi-Fi（約 $27,600 ÷ 4人）</td>
+                  <td class="py-3 px-4 text-right font-semibold">$6,900</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$28,428</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">4. 油費＋隧道停車費</td>
+                  <td class="py-3 px-4">全環島約 2,900 公里油資（約 $6,400 ÷ 4人）＋ Parka 景點停車費</td>
+                  <td class="py-3 px-4 text-right font-semibold">$1,850</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$7,622</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">5. 雙臥室木屋自炊＋3次必試餐廳</td>
+                  <td class="py-3 px-4">超市自炊＋赫本小龍蝦、溫室番茄農場、百年熱狗3大必吃餐廳升級</td>
+                  <td class="py-3 px-4 text-right font-semibold">$4,700</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$19,364</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">6. 冰川健行＋雙溫泉＋觀鯨全包</td>
+                  <td class="py-3 px-4">冰川健行（$1,150）＋ 藍湖＆米湖雙溫泉（$2,650）＋ 觀鯨（$950）</td>
+                  <td class="py-3 px-4 text-right font-semibold">$4,750</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$19,570</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-semibold">7. eSIM上網與香港旅遊保險</td>
+                  <td class="py-3 px-4">15天歐洲 eSIM ＋ 涵蓋冰川健行與租車墊底費之綜合旅遊保</td>
+                  <td class="py-3 px-4 text-right font-semibold">$950</td>
+                  <td class="py-3 px-4 text-right text-slate-500">NT$3,914</td>
+                </tr>
+                <tr class="bg-amber-50 font-bold text-nordic-navy">
+                  <td class="py-3.5 px-4 rounded-bl-xl" colspan="2">Option C 即時試算人均總花費（全體驗升級版・雙溫泉＋冰川全包）</td>
+                  <td id="table-total-hkd-C" class="py-3.5 px-4 text-right text-amber-700 text-base">HKD $48,753</td>
+                  <td id="table-total-twd-C" class="py-3.5 px-4 text-right text-slate-600 rounded-br-xl">約 NT$200,862</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>
@@ -1640,20 +1821,31 @@
         document.getElementById('optC-twd').textContent = `台灣旅伴換算約 NT$${Math.round(totC * TWD_RATE).toLocaleString()} / 人`;
         updateBudgetBadge('optC-badge', totC);
 
-        document.getElementById('table-flight-hkd').textContent = `$${flightHkd.toLocaleString()}`;
-        document.getElementById('table-flight-twd').textContent = `NT$${flightTwd.toLocaleString()}`;
-        document.getElementById('table-total-hkd').textContent = `HKD $${totA.toLocaleString()}`;
-        document.getElementById('table-total-twd').textContent = `約 NT$${Math.round(totA * TWD_RATE).toLocaleString()}`;
+        const optionTotals = { A: totA, B: totB, C: totC };
+        ['A', 'B', 'C'].forEach(opt => {
+          const fHkdEl = document.getElementById(`table-flight-hkd-${opt}`);
+          const fTwdEl = document.getElementById(`table-flight-twd-${opt}`);
+          const tHkdEl = document.getElementById(`table-total-hkd-${opt}`);
+          const tTwdEl = document.getElementById(`table-total-twd-${opt}`);
+          const badgeEl = document.getElementById(`table-buffer-badge-${opt}`);
+          const totOpt = optionTotals[opt];
 
-        const diffA = 50000 - totA;
-        const tableBadge = document.getElementById('table-buffer-badge');
-        if (diffA >= 0) {
-          tableBadge.textContent = `距離 HKD $50,000 上限尚餘 $${diffA.toLocaleString()} 購物緩衝金`;
-          tableBadge.className = 'text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200';
-        } else {
-          tableBadge.textContent = `超出 $50,000 上限 $${Math.abs(diffA).toLocaleString()}（建議切換至 Option B 或等機票促銷）`;
-          tableBadge.className = 'text-xs font-bold text-rose-700 bg-rose-50 px-3 py-1 rounded-full border border-rose-200';
-        }
+          if (fHkdEl) fHkdEl.textContent = `$${flightHkd.toLocaleString()}`;
+          if (fTwdEl) fTwdEl.textContent = `NT$${flightTwd.toLocaleString()}`;
+          if (tHkdEl) tHkdEl.textContent = `HKD $${totOpt.toLocaleString()}`;
+          if (tTwdEl) tTwdEl.textContent = `約 NT$${Math.round(totOpt * TWD_RATE).toLocaleString()}`;
+
+          if (badgeEl) {
+            const diffOpt = 50000 - totOpt;
+            if (diffOpt >= 0) {
+              badgeEl.textContent = `距離 HKD $50,000 上限尚餘 $${diffOpt.toLocaleString()} 購物緩衝金`;
+              badgeEl.className = 'text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 shrink-0';
+            } else {
+              badgeEl.textContent = `超出 $50,000 上限 $${Math.abs(diffOpt).toLocaleString()}（建議切換至 Option B 或等機票促銷）`;
+              badgeEl.className = 'text-xs font-bold text-rose-700 bg-rose-50 px-3 py-1 rounded-full border border-rose-200 shrink-0';
+            }
+          }
+        });
 
         saveLocalState();
       };
@@ -1749,6 +1941,44 @@
         if (!skipReset) {
           window.resetSlotPrice();
         }
+      };
+
+      window.selectBudgetOption = function (opt) {
+        const cardHighlightMap = {
+          A: 'option-card bg-white rounded-3xl shadow-md border-2 border-nordic-emerald flex flex-col justify-between overflow-hidden cursor-pointer',
+          B: 'option-card bg-white rounded-3xl shadow-md border-2 border-nordic-teal flex flex-col justify-between overflow-hidden cursor-pointer',
+          C: 'option-card bg-white rounded-3xl shadow-md border-2 border-nordic-clay flex flex-col justify-between overflow-hidden cursor-pointer'
+        };
+        const cardInactiveMap = {
+          A: 'option-card bg-white rounded-3xl shadow-sm border border-slate-200 hover:border-nordic-emerald/60 flex flex-col justify-between overflow-hidden cursor-pointer',
+          B: 'option-card bg-white rounded-3xl shadow-sm border border-slate-200 hover:border-nordic-teal/60 flex flex-col justify-between overflow-hidden cursor-pointer',
+          C: 'option-card bg-white rounded-3xl shadow-sm border border-slate-200 hover:border-nordic-clay/60 flex flex-col justify-between overflow-hidden cursor-pointer'
+        };
+
+        ['A', 'B', 'C'].forEach(key => {
+          const card = document.getElementById(`option-card-${key}`);
+          const panel = document.getElementById(`budget-panel-${key}`);
+          const tab = document.getElementById(`budget-tab-${key}`);
+
+          if (card) {
+            card.className = key === opt ? cardHighlightMap[key] : cardInactiveMap[key];
+          }
+          if (panel) {
+            panel.classList.toggle('hidden', key !== opt);
+          }
+          if (tab) {
+            if (key === opt) {
+              const activeClass = key === 'A'
+                ? 'px-3.5 py-2 rounded-lg text-xs font-bold bg-emerald-600 text-white shadow-xs transition cursor-pointer'
+                : key === 'B'
+                ? 'px-3.5 py-2 rounded-lg text-xs font-bold bg-nordic-teal text-white shadow-xs transition cursor-pointer'
+                : 'px-3.5 py-2 rounded-lg text-xs font-bold bg-nordic-clay text-white shadow-xs transition cursor-pointer';
+              tab.className = activeClass;
+            } else {
+              tab.className = 'px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-nordic-navy transition cursor-pointer';
+            }
+          }
+        });
       };
 
       window.switchTab = function (tabId) {
