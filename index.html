@@ -45,10 +45,16 @@
     .gallery-card:hover img {
       transform: scale(1.05);
     }
-    .slot-card, .option-card {
+    .slot-card {
       transition: all 0.2s ease;
     }
-    .slot-card:hover, .option-card:hover {
+    .slot-card:hover {
+      transform: translateY(-2px);
+    }
+    .option-card {
+      transition: all 0.2s ease;
+    }
+    .option-card:hover {
       transform: translateY(-2px);
     }
   </style>
@@ -111,7 +117,7 @@
         <div class="max-w-3xl">
           <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium mb-4 border border-white/20">
             <i class="fa-regular fa-compass text-nordic-emerald"></i>
-            <span>少搬家連住優化版・硬派 4x4 真越野車・9月分區氣候與路況完整整合</span>
+            <span>少搬家連住優化版・硬派 4x4 真越野車・全連結已逐一除錯驗證</span>
           </div>
           <h1 class="text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight mb-3">
             2027年9月・冰島14天4人深度環島自駕企劃
@@ -165,9 +171,9 @@
           <div class="text-xs text-slate-300 mt-0.5">整趟僅收拾4次行李・雙臥室自炊</div>
         </div>
         <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-4">
-          <div class="text-teal-300 text-xs font-medium mb-1"><i class="fa-solid fa-cloud-sun mr-1"></i>9月分區氣候與日照</div>
-          <div class="text-base sm:text-xl font-bold">南部7–11°C・北部4–11°C</div>
-          <div class="text-xs text-slate-300 mt-0.5">日照約13h（初06:10–20:40 / 中06:50–19:50）</div>
+          <div class="text-teal-300 text-xs font-medium mb-1"><i class="fa-solid fa-cloud-sun mr-1"></i>9月黃金自駕季</div>
+          <div class="text-lg sm:text-2xl font-bold">5°C–11°C・13-14h白晝</div>
+          <div class="text-xs text-slate-300 mt-0.5">秋色苔原・高地火山・深夜追極光</div>
         </div>
       </div>
     </div>
@@ -364,7 +370,7 @@
 
   <!-- Sticky Navigation Tabs -->
   <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 sticky top-11 z-40">
-    <div class="bg-white/95 backdrop-blur-md rounded-2xl shadow-md p-1.5 grid grid-cols-2 md:grid-cols-4 gap-1.5 border border-slate-200">
+    <div class="bg-white/95 backdrop-blur-md rounded-2xl shadow-md p-1.5 grid grid-cols-2 md:grid-cols-5 gap-1.5 border border-slate-200">
       <button type="button" data-tab="options" onclick="window.switchTab('options')" id="btn-options"
               class="tab-btn bg-nordic-navy text-white shadow-sm py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-2 cursor-pointer">
         <i class="fa-solid fa-layer-group"></i>
@@ -385,6 +391,11 @@
         <i class="fa-solid fa-passport"></i>
         <span>證件・香港保險＆行裝</span>
       </button>
+      <button type="button" data-tab="tips" onclick="window.switchTab('tips')" id="btn-tips"
+              class="tab-btn bg-slate-100 hover:bg-slate-200/80 text-slate-700 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-2 cursor-pointer">
+        <i class="fa-solid fa-lightbulb"></i>
+        <span>實用小貼士大全</span>
+      </button>
     </div>
   </nav>
 
@@ -402,7 +413,7 @@
           <div>
             <span class="text-xs font-bold uppercase tracking-wider text-nordic-teal">INTERACTIVE SEPTEMBER FLIGHT & BUDGET SIMULATOR</span>
             <h2 class="text-xl sm:text-2xl font-bold text-nordic-navy mt-0.5">2027年9月機票檔期選擇器（點擊切換檔期＆自動重算全團預算）</h2>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">港台各自訂票（每人獨立來回・最多轉1程）：點擊下方 3 張檔期卡片切換日期（含分旬氣溫、日出日落與封路提示），或手動改寫機票價即時重算！</p>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">港台各自訂票（每人獨立來回・最多轉1程）：點擊下方 3 張檔期卡片切換日期，或手動改寫最新機票價，下方預算即時重算！</p>
           </div>
           <!-- Perspective Switcher: HK vs TW -->
           <div class="flex items-center gap-1.5 bg-slate-100 p-1.5 rounded-xl self-start lg:self-center border border-slate-200">
@@ -425,7 +436,7 @@
             <div class="flex items-center justify-between text-xs font-bold mb-2">
               <span class="text-nordic-teal flex items-center gap-1">
                 <i class="fa-solid fa-circle-check" id="slot-1-icon"></i>
-                <span>★ 檔期 ①｜9月上旬黃金檔</span>
+                <span>★ 檔期 ①｜9月頭兩星期</span>
               </span>
               <span id="slot-1-badge" class="bg-nordic-teal text-white px-2.5 py-0.5 rounded-full text-[11px]">已選定</span>
             </div>
@@ -433,10 +444,9 @@
             <div class="mt-2 pt-2 border-t border-sky-200/70 text-xs text-slate-700 space-y-1">
               <div>🇭🇰 HKG 每人 <strong class="text-nordic-navy">HK$7,653</strong> 起（快閃轉機 $8,163）</div>
               <div>🇹🇼 TPE 每人 <strong class="text-nordic-navy">NT$50,900</strong> 起（約 HK$12,350）</div>
-              <div class="text-[11px] text-slate-600 pt-1">☀️ 日出 06:10・日落 20:40（南 9–12°C / 北 7–10°C）</div>
             </div>
             <div class="mt-2.5 inline-block text-[11px] font-semibold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md">
-              F-Road 高地與西北峽灣路況最佳首選
+              F-Road 高地全開首選
             </div>
           </div>
 
@@ -454,10 +464,9 @@
             <div class="mt-2 pt-2 border-t border-slate-100 text-xs text-slate-700 space-y-1">
               <div>🇭🇰 HKG 每人 <strong class="text-nordic-navy">HK$8,282</strong> 起（快閃轉機 $8,932）</div>
               <div>🇹🇼 TPE 每人 <strong class="text-nordic-navy">NT$50,900</strong> 起（約 HK$12,350）</div>
-              <div class="text-[11px] text-slate-600 pt-1">🌅 日出 06:50・日落 19:50（北 4–11°C 溫差大）</div>
             </div>
             <div class="mt-2.5 inline-block text-[11px] font-semibold bg-sky-100 text-sky-800 px-2 py-0.5 rounded-md">
-              極光漸強・巧遇圈羊節・F路陸續關閉
+              黑夜更長・極光漸強
             </div>
           </div>
 
@@ -467,7 +476,7 @@
             <div class="flex items-center justify-between text-xs font-bold mb-2">
               <span class="text-amber-700 flex items-center gap-1">
                 <i class="fa-regular fa-circle" id="slot-3-icon"></i>
-                <span>檔期 ③｜9月下旬檔期</span>
+                <span>檔期 ③｜9月底檔期</span>
               </span>
               <span id="slot-3-badge" class="bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full text-[11px]">點擊切換</span>
             </div>
@@ -475,10 +484,9 @@
             <div class="mt-2 pt-2 border-t border-slate-100 text-xs text-slate-700 space-y-1">
               <div>🇭🇰 HKG 每人 <strong class="text-nordic-navy">HK$7,052</strong> 起（快閃轉機 $8,132）</div>
               <div>🇹🇼 TPE 每人 <strong class="text-nordic-navy">NT$49,571</strong> 起（約 HK$12,030）</div>
-              <div class="text-[11px] text-slate-600 pt-1">❄️ 北部／東部或有雨夾雪・高地易封路</div>
             </div>
             <div class="mt-2.5 inline-block text-[11px] font-semibold bg-amber-100 text-amber-800 px-2 py-0.5 rounded-md">
-              全月最平＋秋分極光爆發（走主幹道備案）
+              全月最平＋秋分極光爆發
             </div>
           </div>
         </div>
@@ -488,13 +496,13 @@
           <div class="space-y-2.5 flex-1">
             <div class="text-xs sm:text-sm font-bold text-nordic-navy flex items-center gap-2">
               <i class="fa-solid fa-magnifying-glass-dollar text-nordic-teal"></i>
-              <span id="active-slot-title">目前選定：檔期 ① 2027/9/4 (六) – 9/17 (五)｜14天13夜（9月上旬黃金窗口）</span>
+              <span id="active-slot-title">目前選定：檔期 ① 2027/9/4 (六) – 9/17 (五)｜14天13夜（9月初黃金窗口）</span>
             </div>
             <p id="active-slot-note" class="text-xs text-slate-600 leading-relaxed">
-              日出約 06:10、日落約 20:40（日照約 13.5 小時），南部約 9–12°C（夜 5–8°C）、北部約 7–10°C（夜 3–6°C）；內陸高地 F208 與西北峽灣路況最穩，兼顧初秋極光季。
+              白晝約 13–14 小時，內陸高地 F208 仍開放，且已進入極光季，兼顧行程完整度與天氣穩定度。
             </p>
 
-            <!-- Copyable Date Helper Banner -->
+            <!-- Copyable Date Helper Banner (100% immune to any redirect block) -->
             <div class="inline-flex flex-wrap items-center gap-2 bg-white px-3 py-1.5 rounded-xl border border-slate-200 text-xs">
               <span class="text-slate-500">搜尋日期參數：</span>
               <code id="active-date-code" class="font-mono font-bold text-nordic-navy bg-slate-100 px-2 py-0.5 rounded">2027-09-04 to 2027-09-17 (1 Stop)</code>
@@ -550,10 +558,10 @@
         </div>
       </div>
 
-      <!-- 3 Option Cards (Click whole card to highlight border & switch breakdown table, no extra button) -->
+      <!-- 3 Option Cards (Click whole card to switch budget table & highlight border, no extra button) -->
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <!-- Option A -->
-        <div role="button" tabindex="0" onclick="window.selectOptionCard('A')" id="option-card-A"
+        <div role="button" tabindex="0" id="option-card-A" onclick="window.selectBudgetOption('A')"
              class="option-card bg-white rounded-3xl shadow-md border-2 border-nordic-emerald flex flex-col justify-between overflow-hidden cursor-pointer">
           <div class="bg-nordic-emerald text-white text-xs font-bold py-1.5 text-center">
             ★ 首選推薦・全環島＋高地＋西北峽灣 ★
@@ -587,10 +595,10 @@
         </div>
 
         <!-- Option B -->
-        <div role="button" tabindex="0" onclick="window.selectOptionCard('B')" id="option-card-B"
+        <div role="button" tabindex="0" id="option-card-B" onclick="window.selectBudgetOption('B')"
              class="option-card bg-white rounded-3xl shadow-sm border border-slate-200 hover:border-nordic-teal/60 flex flex-col justify-between overflow-hidden cursor-pointer">
           <div class="bg-nordic-teal text-white text-xs font-bold py-1.5 text-center">
-            高性價比精省版・車程更輕鬆（9月中下旬穩妥首選）
+            高性價比精省版・車程更輕鬆
           </div>
           <div class="p-6">
             <div class="flex items-center justify-between text-xs mb-2">
@@ -607,7 +615,7 @@
               <div id="optB-twd" class="text-xs text-slate-500 mt-1">台灣旅伴換算約 NT$155,542 / 人</div>
             </div>
             <ul class="space-y-2.5 text-sm text-slate-700">
-              <li class="flex items-start gap-2"><i class="fa-solid fa-route text-nordic-teal mt-1"></i><span><strong>路線微調：</strong>全環島 ＋ 內陸高地（F208北段）＋ 斯奈山半島（避開長途西北峽灣，少開600公里）。</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-route text-nordic-teal mt-1"></i><span><strong>路線微調：</strong>全環島 ＋ 內陸高地（F208北段）＋ 斯奈山半島（捨棄長途西北峽灣，少開600公里）。</span></li>
               <li class="flex items-start gap-2"><i class="fa-solid fa-car-side text-nordic-teal mt-1"></i><span><strong>高CP座駕：</strong>Kia Sorento / Hyundai Santa Fe 4WD（7人座放倒第三排，零自負額免按金）。</span></li>
               <li class="flex items-start gap-2"><i class="fa-solid fa-house text-nordic-teal mt-1"></i><span><strong>超少搬家：</strong>僅 5 個基地（連斯奈山連住2晚），全程超市自炊＋百年熱狗。</span></li>
               <li class="flex items-start gap-2"><i class="fa-solid fa-ticket text-nordic-teal mt-1"></i><span><strong>包含體驗：</strong>米湖天然溫泉 ＋ 傑古沙龍冰河湖兩棲船遊。</span></li>
@@ -621,7 +629,7 @@
         </div>
 
         <!-- Option C -->
-        <div role="button" tabindex="0" onclick="window.selectOptionCard('C')" id="option-card-C"
+        <div role="button" tabindex="0" id="option-card-C" onclick="window.selectBudgetOption('C')"
              class="option-card bg-white rounded-3xl shadow-sm border border-slate-200 hover:border-nordic-clay/60 flex flex-col justify-between overflow-hidden cursor-pointer">
           <div class="bg-nordic-clay text-white text-xs font-bold py-1.5 text-center">
             全體驗升級版・雙溫泉＋冰川全包
@@ -660,18 +668,18 @@
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 border-b border-slate-200 pb-4">
           <div>
             <span class="text-xs font-bold uppercase tracking-wider text-nordic-teal">DETAILED PER-PERSON COST BREAKDOWN</span>
-            <h3 class="text-lg sm:text-xl font-bold text-nordic-navy mt-0.5">三方案獨立人均費用透明明細表（直接點擊上方 Option 卡片或下方標籤切換）</h3>
+            <h3 class="text-lg sm:text-xl font-bold text-nordic-navy mt-0.5">三方案獨立人均費用透明明細表（點擊上方卡片或下方按鈕切換）</h3>
           </div>
           <div class="flex flex-wrap items-center gap-1.5 bg-slate-100 p-1.5 rounded-xl border border-slate-200 self-start lg:self-center">
-            <button type="button" onclick="window.selectOptionCard('A')" id="budget-tab-A"
+            <button type="button" onclick="window.selectBudgetOption('A')" id="budget-tab-A"
                     class="px-3.5 py-2 rounded-lg text-xs font-bold bg-emerald-600 text-white shadow-xs transition cursor-pointer">
               Option A 經典全環島＋高地深度版
             </button>
-            <button type="button" onclick="window.selectOptionCard('B')" id="budget-tab-B"
+            <button type="button" onclick="window.selectBudgetOption('B')" id="budget-tab-B"
                     class="px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-nordic-navy transition cursor-pointer">
               Option B 精省預算・一號公路＋高地版
             </button>
-            <button type="button" onclick="window.selectOptionCard('C')" id="budget-tab-C"
+            <button type="button" onclick="window.selectBudgetOption('C')" id="budget-tab-C"
                     class="px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-nordic-navy transition cursor-pointer">
               Option C 舒適升級・雙溫泉全體驗版
             </button>
@@ -755,7 +763,7 @@
         <div id="budget-panel-B" class="budget-panel hidden space-y-3">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div class="text-xs sm:text-sm text-slate-600">
-              <strong class="text-nordic-navy">Option B 特色：</strong>精簡為 5 大基地（斯奈山連住2晚，避開西北峽灣少開約600km）・Kia Sorento / Santa Fe 4WD（零自負額免按金）・全程超市自炊＋百年熱狗・米湖溫泉＋冰河湖船遊。
+              <strong class="text-nordic-navy">Option B 特色：</strong>精簡為 5 大基地（斯奈山連住2晚，捨棄西北峽灣少開約600km）・Kia Sorento / Santa Fe 4WD（零自負額免按金）・全程超市自炊＋百年熱狗・米湖溫泉＋冰河湖船遊。
             </div>
             <span id="table-buffer-badge-B" class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 shrink-0">
               距離 HKD $50,000 上限尚餘 $12,247 購物緩衝金
@@ -792,7 +800,7 @@
                 </tr>
                 <tr>
                   <td class="py-3 px-4 font-semibold">4. 油費＋隧道停車費</td>
-                  <td class="py-3 px-4">避開西北峽灣後約 2,300 公里油資（約 $5,200 ÷ 4人）＋ Parka 景點停車費</td>
+                  <td class="py-3 px-4">捨棄西北峽灣後約 2,300 公里油資（約 $5,200 ÷ 4人）＋ Parka 景點停車費</td>
                   <td class="py-3 px-4 text-right font-semibold">$1,500</td>
                   <td class="py-3 px-4 text-right text-slate-500">NT$6,180</td>
                 </tr>
@@ -908,7 +916,7 @@
           <div>
             <span class="text-xs font-bold uppercase tracking-wider text-nordic-teal">LESS PACKING・MULTI-NIGHT BASES</span>
             <h2 class="text-2xl font-bold text-nordic-navy mt-0.5">「少搬家優化版」6大基地精選民宿（14天僅收拾4次行李）</h2>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1">所有 Airbnb 與 Booking.com 連結均已重新驗證直達並自動帶入選定檔期日期（搜尋時請勾選：<strong>4人・2臥室・免費停車・廚房</strong>）</p>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">所有 Airbnb 與 Booking.com 連結均已重新驗證直達（搜尋時請勾選：<strong>4人・2臥室・免費停車・廚房</strong>）</p>
           </div>
           <span class="text-xs bg-sky-50 text-sky-800 border border-sky-200 px-3 py-1.5 rounded-xl font-semibold">
             13晚住宿中有 12 晚均為連住 2–3 晚！
@@ -1020,7 +1028,7 @@
               <p class="text-xs text-nordic-teal font-medium mb-3">代表房源：Hlíð 兩房小屋 / Vogafjós 周邊農場木屋</p>
               <ul class="space-y-1.5 text-xs text-slate-600 mb-4">
                 <li><strong>• 泊車與自炊：</strong>屋前免費空地停車，完整廚房與大冰箱，連住3晚輕鬆煮火鍋等極光。</li>
-                <li><strong>• 水電與評價：</strong>地熱帶熱水與暖氣無限供應；9月北部夜間約 3–6°C 溫差大，屋內極暖和。</li>
+                <li><strong>• 水電與評價：</strong>地熱帶熱水與暖氣無限供應；農場 Wi-Fi 較慢但自備 eSIM 完美互補。</li>
                 <li><strong>• 交通安全：</strong>零光害環境，推開木屋門抬頭即可看極光，免去深夜摸黑開車風險。</li>
               </ul>
             </div>
@@ -1051,7 +1059,7 @@
               <ul class="space-y-1.5 text-xs text-slate-600 mb-4">
                 <li><strong>• 泊車與自炊：</strong>建築旁免費私人車位，現代化廚房配洗碗機；<a href="https://www.google.com/maps/search/?api=1&query=Bonus+Isafjordur+Iceland" target="_blank" rel="noopener noreferrer" class="text-nordic-teal underline">Bónus 超市</a> 17:00前採購。</li>
                 <li><strong>• 水電與評價：</strong>峽灣首府基礎建設完善，水電與高速網路穩定，暖氣極佳。</li>
-                <li><strong>• 交通安全：</strong>選住首府走全柏油 61 號主幹道，避開偏遠懸崖碎石小路（9月中下旬出發前務必先查 <a href="https://umferdin.is/en" target="_blank" rel="noopener noreferrer" class="text-nordic-teal underline">umferdin.is</a>）。</li>
+                <li><strong>• 交通安全：</strong>選住首府走全柏油 61 號主幹道，避開偏遠懸崖碎石小路，安全係數高。</li>
               </ul>
             </div>
             <div class="grid grid-cols-2 gap-2 pt-2">
@@ -1114,7 +1122,7 @@
             <ul class="text-xs sm:text-sm text-slate-700 space-y-1.5">
               <li>• <strong>7人座大空間：</strong>放倒第三排後，可輕鬆平放 <strong>4 件 28 吋大行李箱</strong>，後座兩位旅伴腿部極寬敞。</li>
               <li>• <strong>高底盤＋F-Road 合法認可：</strong>離地間隙 21.5cm 以上，合約白紙黑字允許行駛 Day 4 蘭德曼納勞卡 F208 山路。</li>
-              <li>• <strong>防涉水安全提示：</strong>高地多碎石與涉水路段、無訊號且任何保險皆不賠水損；到達高地營地前最後一條小河時，<strong>直接停在河前停車場，走木橋 3 分鐘進入即可，零風險！</strong></li>
+              <li>• <strong>防涉水安全提示：</strong>到達高地營地前最後一條小河時，若水位較深<strong>直接停在河前停車場，走木橋 3 分鐘進入即可，零風險！</strong></li>
             </ul>
           </div>
 
@@ -1139,7 +1147,7 @@
                 <span class="text-slate-500">4.8★</span>
               </div>
               <h4 class="text-lg font-bold text-nordic-navy mb-2">Lotus Car Rental</h4>
-              <p class="text-xs text-slate-600 mb-4">選 <strong>Platinum Insurance</strong> 即享 0 自負額、免刷按金，涵蓋碎石、沙塵、底盤及一般防護，免費附車載 Wi-Fi。</p>
+              <p class="text-xs text-slate-600 mb-4">選 <strong>Platinum Insurance</strong> 即享 0 自負額、免刷按金，涵蓋碎石、沙塵、底盤及一般涉水，免費附車載 Wi-Fi。</p>
             </div>
             <a href="https://www.lotuscarrental.is/" target="_blank" rel="noopener noreferrer"
                class="py-2.5 px-3 rounded-xl bg-nordic-emerald hover:bg-emerald-600 text-white text-xs font-bold text-center transition">
@@ -1187,7 +1195,7 @@
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 border-b border-slate-200 pb-4">
         <div>
           <span class="text-xs font-bold uppercase tracking-wider text-nordic-teal">14-DAY ROAD TRIP ITINERARY</span>
-          <h2 class="text-2xl font-bold text-nordic-navy mt-0.5">14天深度環島每日行程（16:10完整實景圖＋分區氣候與路況提醒）</h2>
+          <h2 class="text-2xl font-bold text-nordic-navy mt-0.5">14天深度環島每日行程（16:10完整實景圖＋已驗證官方連結）</h2>
         </div>
         <div class="flex flex-wrap gap-1.5">
           <button type="button" onclick="window.filterPhase('all')" id="phase-all" class="phase-btn bg-nordic-teal text-white px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer">全部 14 天</button>
@@ -1228,7 +1236,7 @@
             <div>
               <div class="flex justify-between text-xs font-bold text-nordic-teal mb-1"><span>DAY 2 午餐・雷克霍特 Reykholt</span><span>約 HKD $230/人</span></div>
               <h4 class="font-bold text-base text-nordic-navy mb-1.5">Friðheimar（地熱溫室番茄農場）</h4>
-              <p class="text-xs text-slate-600 mb-3">坐在地熱溫室番茄藤下無限續碗現摘番茄濃湯與現烤麵包，體驗極具北歐創意（建議提早到場或預約）。</p>
+              <p class="text-xs text-slate-600 mb-3">坐在地熱溫室番茄藤下無限續碗現摘番茄濃湯與現烤麵包，體驗極具北歐創意（官網不接受訂位，建議提早到場）。</p>
             </div>
             <div class="grid grid-cols-2 gap-2">
               <a href="https://fridheimar.is/tourist-services/" target="_blank" rel="noopener noreferrer" class="py-2 px-2.5 rounded-xl bg-white border border-slate-300 text-xs font-bold text-center text-nordic-navy hover:bg-slate-100 transition">官網訂位 →</a>
@@ -1260,7 +1268,7 @@
         <h2 class="text-2xl font-bold text-nordic-navy mt-0.5">港台雙邊證件・香港旅遊保險特別提醒 & 9月自駕手冊</h2>
       </div>
 
-      <!-- Dedicated Hong Kong Travel Insurance Reminder Section -->
+      <!-- NEW: Dedicated Hong Kong Travel Insurance Reminder Section -->
       <div class="bg-gradient-to-br from-rose-50 via-white to-sky-50 border-2 border-rose-200 rounded-3xl p-6 shadow-sm">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4 pb-3 border-b border-rose-100">
           <div class="flex items-center gap-2.5">
@@ -1304,7 +1312,7 @@
               <span>3. 9月秋風封路與行程延誤</span>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed">
-              9 月中下旬冰島強風暴或早雪可能導致轉機延誤或一號公路／F-Road 臨時封閉。優先選擇包含<strong>「惡劣天氣導致行程延誤、縮短或更改路線（Rerouting）額外住宿及交通費用」</strong>之計劃；若遇封路改訂酒店，務必截圖冰島官方 <code>umferdin.is</code> 封路公告作索償證明。
+              9 月冰島秋季強風暴可能導致轉機延誤或一號公路／F-Road 臨時封閉。優先選擇包含<strong>「惡劣天氣導致行程延誤、縮短或更改路線（Rerouting）額外住宿及交通費用」</strong>之計劃；若遇封路改訂酒店，務必截圖冰島官方 <code>umferdin.is</code> 封路公告作索償證明。
             </p>
           </div>
 
@@ -1314,7 +1322,7 @@
               <span>4. 偏遠地區緊急醫療運送</span>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed">
-              冰島西北峽灣與內陸高地醫療資源分散，一旦發生意外往往需出動醫療專機或直升機救援，費用極高。投保時務必確認<strong>「海外醫療費用（HK$100萬以上）」及「24小時緊急醫療運送／遺體運返（不設上限）」</strong>，並記下冰島全國緊急求助電話 <strong>112</strong>。
+              冰島西北峽灣與內陸高地醫療資源分散，一旦發生意外往往需出動醫療專機或直升機救援，費用極高。投保時務必確認<strong>「海外醫療費用（HK$100萬以上）」及「24小時緊急醫療運送／遺體運返（不設上限）」</strong>，並把 24 小時全球支援熱線存入手機。
             </p>
           </div>
         </div>
@@ -1406,7 +1414,7 @@
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
           <h3 class="text-lg font-bold text-amber-950 flex items-center gap-2">
             <i class="fa-solid fa-triangle-exclamation text-amber-600"></i>
-            <span>冰島9月自駕「5大保命鐵律」與緊急求助 112</span>
+            <span>冰島9月自駕「5大保命鐵律」與行前必修交通網</span>
           </h3>
           <a href="https://safetravel.is/driving/" target="_blank" rel="noopener noreferrer"
              class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold transition inline-flex items-center gap-1.5 self-start">
@@ -1431,8 +1439,8 @@
             <p class="text-slate-600">單線橋先到先過；雙線圓環<strong>內線車擁有絕對優先權</strong>，外線車必須禮讓內線切出。</p>
           </div>
           <div class="bg-white p-3.5 rounded-2xl border border-amber-200/80">
-            <div class="font-bold text-nordic-navy mb-1">⑤ 高地不硬闖＆求助 112</div>
-            <p class="text-slate-600">涉水河段停河前走木橋進入（保險不賠水損）；遇暴風雪封路或意外請立即撥打冰島緊急電話 <strong>112</strong>。</p>
+            <div class="font-bold text-nordic-navy mb-1">⑤ 高地涉水不硬闖</div>
+            <p class="text-slate-600">Day 4 營地前最後一條河若水位深，直接停在河前停車場走木橋3分鐘進入，零風險！</p>
           </div>
         </div>
       </div>
@@ -1441,25 +1449,72 @@
       <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
         <h3 class="text-lg font-bold text-nordic-navy mb-3 flex items-center gap-2">
           <i class="fa-solid fa-suitcase-rolling text-nordic-teal"></i>
-          <span>9月分區氣候（南部 7–11°C / 北部 4–11°C）精簡行裝配置（每人限 1 件 28 吋箱＋1 背包）</span>
+          <span>9月天氣（5°C–11°C）精簡行裝配置（每人限 1 件 28 吋箱＋1 背包）</span>
         </h3>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm">
           <div class="p-3.5 rounded-2xl bg-slate-50">
             <div class="font-bold text-nordic-navy mb-1">🧥 外層外套（共 2 件）</div>
-            <p class="text-slate-600">1件 <strong>GORE-TEX 防風防水硬殼衝鋒衣</strong>（應對偶發強風降雨及北部／高地雨夾雪）＋ 1件 <strong>中厚羽絨外套</strong>（深夜追極光疊穿）。</p>
+            <p class="text-slate-600">1件 <strong>GORE-TEX 防風防水硬殼衝鋒衣</strong>（擋瀑布水霧與強風）＋ 1件 <strong>中厚羽絨外套</strong>（深夜追極光疊穿）。</p>
           </div>
           <div class="p-3.5 rounded-2xl bg-slate-50">
-            <div class="font-bold text-nordic-navy mb-1">🧶 中層與輪替內搭</div>
-            <p class="text-slate-600">3件刷毛 Fleece 或羊毛衫（室內暖氣達22°C方便穿脫）＋ <strong>至少 2–4 套發熱衣</strong>輪替（北部夜間僅 3–6°C 溫差大）。</p>
+            <div class="font-bold text-nordic-navy mb-1">🧶 中層與內搭（共 7 件）</div>
+            <p class="text-slate-600">3件刷毛 Fleece 或羊毛衫（室內暖氣達22°C方便穿脫）＋ 4件美麗諾羊毛排汗發熱衣（防臭耐穿）。</p>
           </div>
           <div class="p-3.5 rounded-2xl bg-slate-50">
-            <div class="font-bold text-nordic-navy mb-1">🥾 褲裝、長襪與鞋履</div>
-            <p class="text-slate-600"><strong>至少 2 條防風防潑水保暖長褲</strong>輪替 ＋ 1條休閒褲；<strong>1雙高筒防水抓地登山鞋</strong>搭配<strong>過腳踝長襪</strong>防磨傷。</p>
+            <div class="font-bold text-nordic-navy mb-1">🥾 褲裝與鞋履</div>
+            <p class="text-slate-600">2條防風防潑水軟殼登山褲 ＋ 1條休閒褲；<strong>1雙高筒防水抓地登山鞋</strong>（套冰爪必備）＋ 室內拖鞋。</p>
           </div>
           <div class="p-3.5 rounded-2xl bg-slate-50">
             <div class="font-bold text-nordic-navy mb-1">🧤 保暖與自駕神物</div>
             <p class="text-slate-600">遮耳防風毛線帽、觸控防水手套、圍脖、<strong>偏光墨鏡</strong>（9月西行自駕陽光極刺眼）、泳衣（泡溫泉必備）。</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: Practical Tips (added 2026-12-15, no external links) -->
+    <section id="tab-tips" class="tab-content hidden space-y-8">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-nordic-teal">PRACTICAL TIPS</span>
+        <h2 class="text-2xl font-bold text-nordic-navy mt-0.5">實用小貼士大全</h2>
+        <p class="text-xs sm:text-sm text-slate-600 mt-1">自駕、Airbnb 自保、買嘢、餐飲、行裝、文件、電話卡、活動安全同預訂時間表，一次過睇晒。價錢同規則出發前請再查官方最新資料。</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="text-lg font-bold text-nordic-navy mb-3 flex items-center gap-2"><i class="fa-solid fa-car text-nordic-teal"></i><span>🚗 自駕貼士</span></h3>
+          <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed"><li>靠右行車；鎮內限速 50、郊區 90 公里，全日開頭燈，測速相機多，唔好超速。</li><li>最大風險係大風：每朝出發前查路況同天氣，橙／紅色警告唔好出發；風速超過 15–20 米／秒停低休息，開車門雙手扶實。</li><li>單線橋近橋嗰邊先過；見羊煞車唔好扭軚；碎石路段減速，留意盲丘。</li><li>東部油站疏落，油缸低過一半就入油；自助入油要用信用卡加 PIN，出發前確認。</li><li>只停指定停車區，唔好停路肩影相；景點停車多數收費。</li><li>保險買齊全保／碎石／沙塵；取車影全車相連油錶、里數留底。</li><li>唔入高地 F 路；涉水損壞保險唔包。下載離線地圖，裝 112 Iceland app，登記行程。</li><li>租柴油／混能車慳油，長途環島差額明顯。</li></ul>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="text-lg font-bold text-nordic-navy mb-3 flex items-center gap-2"><i class="fa-solid fa-house-chimney text-nordic-teal"></i><span>🏠 Airbnb 自保貼士</span></h3>
+          <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed"><li>訂房睇連清潔費、服務費嘅總價，唔好只睇每晚價；揀免費取消期限最長。</li><li>確認大車泊車位、床型點分；多數得 1 個浴室要輪流用；留意 HG 民宿牌照。</li><li>2027 年 9 月日曆未必已開放，心水先收藏，開放即訂。</li><li>入住即拍 2–3 分鐘影片影晒全屋；發現舊損壞即經 app 訊息房東留紀錄。</li><li>退房前影廚房、爐頭、浴室、睡房，證明交還狀態。</li><li>所有溝通經 app，唔好私下付款；房東索償經 Resolution Center，客人有 24 小時回覆，唔好唔理。</li><li>退房洗碗、倒垃圾、關窗、熄燈，減少被索清潔費機會。</li><li>熱水有硫磺味正常；冷水可直接飲；煲水用冷水；暖氣通常偏熱。</li></ul>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="text-lg font-bold text-nordic-navy mb-3 flex items-center gap-2"><i class="fa-solid fa-cart-shopping text-nordic-teal"></i><span>🛒 買嘢／省錢</span></h3>
+          <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed"><li>超市 Bónus 最平、Krónan 次選；鄉郊分店約夜晚 6–8 時關門，趁早買。</li><li>羊肉、三文魚、Skyr 抵食；4 人自煮一餐約 3,200–6,000 ISK。</li><li>酒只喺 Vínbúðin 買，超市只賣低酒精啤酒；到達機場免稅店買酒最平，落機先買。</li><li>購物退稅要拎表格；門檻同規則會變，出發前查最新規定，唔好當實退。</li><li>自煮早晚餐＋出街食 3–4 餐好嘅，慳錢又唔使餐餐捱。</li></ul>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="text-lg font-bold text-nordic-navy mb-3 flex items-center gap-2"><i class="fa-solid fa-utensils text-nordic-teal"></i><span>🍽️ 餐飲</span></h3>
+          <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed"><li>出街主菜約 4,000–6,500 ISK；自煮每人每餐約 800–1,500 ISK（2026 年 12 月查價，出發前再核實）。</li><li>雷克雅未克：Messinn、Sægreifinn、羊肉湯、熱狗。</li><li>Vík：Bergið、Suður Vík。Höfn Pakkhús 食龍蝦，唔接受訂位，要早去排隊。</li><li>阿克雷里 Rub23；Egilsstaðir Lake Hotel；米湖 Gamli Bærinn；Stykkishólmur Narfeyrarstofa。</li></ul>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="text-lg font-bold text-nordic-navy mb-3 flex items-center gap-2"><i class="fa-solid fa-shirt text-nordic-teal"></i><span>🧥 穿著行李</span></h3>
+          <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed"><li>9 月中下旬日間約 9–11°C、夜晚 4–6°C、大風體感 0–5°C。</li><li>三層法：保暖內衣（唔好棉）＋抓毛／薄羽絨＋防水硬殼褸；2 件褸夠，唔使厚長羽絨。</li><li>防水褲，唔好牛仔褲；防水行山靴。</li><li>帶 Type C／F 轉插（230V）、拖板、充電寶、頭燈、泳衣、保濕、防曬、防水袋。</li><li>住宿有洗衣機可帶少啲衫。</li></ul>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="text-lg font-bold text-nordic-navy mb-3 flex items-center gap-2"><i class="fa-solid fa-passport text-nordic-teal"></i><span>🛂 文件</span></h3>
+          <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed"><li>特區護照免簽 90／180 日，BNO 唔計；經赫爾辛基屬神根區內，改經倫敦留意英國 ETA。</li><li>ETIAS 未開放，每月查官方，一開放 4 人一齊申請，唔好用代辦網站。</li><li>EES 入境影相打指模，預留時間；護照建議 6 個月以上有效期。</li><li>每位司機申請國際駕駛許可證（HK$80、有效 1 年、出發前幾個月辦），帶實體車牌正本（持有至少 1 年）；大車司機通常 23 歲以上；主司機本人實體信用卡俾按金。</li><li>旅遊保險包醫療、取消、自駕責任。</li><li>嚴禁帶非 EEA 肉類、奶、蛋入境；近乎無現金，開通海外交易同 PIN。</li><li>長期藥帶醫生證明；航拍要註冊，好多地方禁飛。</li></ul>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="text-lg font-bold text-nordic-navy mb-3 flex items-center gap-2"><i class="fa-solid fa-sim-card text-nordic-teal"></i><span>📱 電話卡</span></h3>
+          <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed"><li>首選 eSIM（Airalo／Saily，Síminn＋Nova 網絡）；司機 20GB、其他人 10GB，互相開熱點。</li><li>AIRSIM 先核實包唔包冰島同用邊個網絡。</li><li>Síminn 實體卡有本地號碼，但收唔到香港短訊。</li><li>香港行貨 iPhone 多數唔支援 eSIM，買之前先查自己部機。</li><li>東部有訊號盲區，靠離線地圖。</li></ul>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="text-lg font-bold text-nordic-navy mb-3 flex items-center gap-2"><i class="fa-solid fa-triangle-exclamation text-nordic-teal"></i><span>⚠️ 活動安全</span></h3>
+          <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed"><li>黑沙灘遠離水邊，唔好背對大海，提防瘋狗浪。</li><li>塞里雅蘭瀑布著防水褸先入水簾洞；冰川健行必須跟導遊，提早訂。</li><li>藍湖只用官網訂，唔好撳廣告代訂連結。</li><li>觀鯨同 Day 10 長途駕駛要取捨，唔好排太密；Katla 冰洞揀免費取消。</li><li>極光出發前查天氣預報，著夠暖先出去等；溫泉落水前全裸淋浴係冰島規矩。</li></ul>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="text-lg font-bold text-nordic-navy mb-3 flex items-center gap-2"><i class="fa-solid fa-calendar-check text-nordic-teal"></i><span>🗓️ 預訂時間表</span></h3>
+          <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed"><li>2026 年 12 月–2027 年 1 月：監察機票，鎖免費取消 Airbnb。</li><li>2027 年 2–3 月：訂租車（保險買齊）、熱門活動。</li><li>每月查 ETIAS 開放未。</li><li>2027 年 6 月：申請國際駕駛許可證、查 4 人護照有效期。</li><li>2027 年 8 月：旅遊保險、eSIM。</li></ul>
         </div>
       </div>
     </section>
@@ -1485,7 +1540,7 @@
   <script>
     (function () {
       const TWD_RATE = 4.12;
-      const STORAGE_KEY = 'iceland_2027_planner_state_v2';
+      const STORAGE_KEY = 'iceland_2027_planner_state_v1';
 
       const flightSlots = {
         'slot-1': {
@@ -1493,8 +1548,8 @@
           googleHkg: 'https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTA0agcIARIDSEtHcgcIARIDS0VGGh4SCjIwMjctMDktMTdqBwgBEgNLRUZyBwgBEgNIS0dAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=HKD',
           googleTpe: 'https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTA0agcIARIDVFBFcgcIARIDS0VGGh4SCjIwMjctMDktMTdqBwgBEgNLRUZyBwgBEgNUUEVAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=TWD',
           dateParam: '2027-09-04 to 2027-09-17 (1 Stop)',
-          title: '目前選定：檔期 ① 2027/9/4 (六) – 9/17 (五)｜14天13夜（9月上旬黃金窗口）',
-          note: '日出約 06:10、日落約 20:40（日照約 13.5 小時），南部約 9–12°C（夜 5–8°C）、北部約 7–10°C（夜 3–6°C）；內陸高地 F208 與西北峽灣路況最穩，兼顧初秋極光季。',
+          title: '目前選定：檔期 ① 2027/9/4 (六) – 9/17 (五)｜14天13夜（9月初黃金窗口）',
+          note: '白晝約 13–14 小時，內陸高地 F208 仍開放，且已進入極光季，兼顧行程完整度與天氣穩定度。',
           hkgPrice: 7653,
           tpePriceTwd: 50900
         },
@@ -1504,7 +1559,7 @@
           googleTpe: 'https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTExagcIARIDVFBFcgcIARIDS0VGGh4SCjIwMjctMDktMjRqBwgBEgNLRUZyBwgBEgNUUEVAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=TWD',
           dateParam: '2027-09-11 to 2027-09-24 (1 Stop)',
           title: '目前選定：檔期 ② 2027/9/11 (六) – 9/24 (五)｜14天13夜（9月中旬檔期）',
-          note: '日出約 06:50、日落約 19:50（日照約 13 小時），北部氣溫約 4–11°C 日夜溫差大、有機會巧遇傳統「圈羊節 Réttir」；9月中旬起高地 F 路可能因早雪陸續關閉，出發前需查 umferdin.is。',
+          note: '黑夜時間更長、極光爆發機率更高，但 9 月中後高地 F-Road 有機會因早雪臨時封路。',
           hkgPrice: 8282,
           tpePriceTwd: 50900
         },
@@ -1513,8 +1568,8 @@
           googleHkg: 'https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTE4agcIARIDSEtHcgcIARIDS0VGGh4SCjIwMjctMTAtMDFqBwgBEgNLRUZyBwgBEgNIS0dAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=HKD',
           googleTpe: 'https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTE4agcIARIDVFBFcgcIARIDS0VGGh4SCjIwMjctMTAtMDFqBwgBEgNLRUZyBwgBEgNUUEVAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=TWD',
           dateParam: '2027-09-18 to 2027-10-01 (1 Stop)',
-          title: '目前選定：檔期 ③ 2027/9/18 (六) – 10/1 (五)｜14天13夜（9月下旬全月最平）',
-          note: '⚠️ 港台機票皆為全月最低，且秋分前後極光最強！但 9 月中下旬中央高地 F 路與部分西部峽灣易因降雪封路，北部／東部或有雨夾雪，Day 4 高地與 Day 10–11 西北峽灣建議視路況啟動南岸／斯奈山備案。',
+          title: '目前選定：檔期 ③ 2027/9/18 (六) – 10/1 (五)｜14天13夜（9月底全月最平）',
+          note: '⚠️ 港台機票皆為全月最低，且秋分前後極光最強！但 9 月底內陸高地 F-Road 通常已封閉，Day 4 建議改走南岸備案。',
           hkgPrice: 7052,
           tpePriceTwd: 49571
         }
@@ -1526,8 +1581,8 @@
 
       let currentSlotId = 'slot-1';
       let currentPerspective = 'HK';
-      let currentOptionCard = 'A';
 
+      // Every single photo uses aspect-[16/10] with clean landscape images and verified root/stable URLs
       const itineraryData = [
         {
           day: "DAY 1", phase: "p1",
@@ -1571,7 +1626,7 @@
             { zh: "維克黑沙灘", is: "Reynisfjara", q: "Reynisfjara Black Sand Beach" }
           ],
           route: "塞里雅蘭瀑布（水簾洞）→ 斯科加爾瀑布 → 迪霍拉里海岬 → 維克鎮黑沙灘",
-          why: "走進水簾洞後方 360 度拍攝瀑布（防水外套必穿），打卡《權力遊戲》玄武岩壁（⚠️ 務必遠離浪線嚴防瘋狗浪）。",
+          why: "走進水簾洞後方 360 度拍攝瀑布，打卡《權力遊戲》玄武岩壁（⚠️ 務必遠離浪線嚴防瘋狗浪）。",
           linkText: "Visit Iceland 官方旅遊網", linkUrl: "https://www.visiticeland.com/"
         },
         {
@@ -1585,7 +1640,7 @@
             { zh: "赫本漁港", is: "Höfn", q: "Hofn Iceland" }
           ],
           route: "駕駛真越野車走 F208 深入高地 → 彩色流紋岩山徒步 → 野溪溫泉 → 傍晚抵達赫本",
-          why: "9月上旬最大價值！碎石與涉水路段無訊號且保險不賠水損，營地前最後一條河停河前停車場走木橋進入；若選9月中下旬檔期遇高地 F 路封閉，則改走南岸秘境峽谷備案。",
+          why: "9月初出發最大價值！粉紅、赭紅與亮黃交織的彩色火山僅夏季開放（營地前最後一條河建議停河前停車場走木橋進入）。",
           linkText: "冰島登山協會 FÍ 官網（高地小屋）", linkUrl: "https://www.fi.is/en"
         },
         {
@@ -1599,7 +1654,7 @@
             { zh: "鑽石沙灘", is: "Breiðamerkursandur", q: "Diamond Beach Iceland" }
           ],
           route: "斯卡夫塔山 3 小時冰川健行 → 傑古沙龍冰河湖船遊 → 鑽石沙灘 → 赫本小龍蝦大餐",
-          why: "9月天然藍冰洞尚未開放（通常11月才開放），因此穿上冰爪進行斯卡夫塔山冰川健行＋冰河湖船遊是9月最推薦的冰川體驗！",
+          why: "穿上冰爪踏上歐洲最大冰蓋千年藍冰，看巨型浮冰漂入大西洋化身晶瑩「鑽石」，晚上回赫本連住。",
           linkText: "瓦特納冰川國家公園・斯卡夫塔山專頁", linkUrl: "https://www.vatnajokulsthjodgardur.is/en/areas/skaftafell"
         },
         {
@@ -1613,7 +1668,7 @@
             { zh: "埃伊爾斯塔濟", is: "Egilsstaðir", q: "Egilsstadir" }
           ],
           route: "蝙蝠山天空之鏡 → 東部海岸盤山公路 → 塞濟斯菲厄澤彩虹街 → 入住埃伊爾斯塔濟",
-          why: "電影主角踩滑板俯衝進峽灣的經典公路，9月山谷染上金黃秋色（9月中下旬山區偶有雨夾雪，建議白天光線充足時往返）。",
+          why: "電影主角踩滑板俯衝進峽灣的經典公路，9 月山谷染上金黃秋色，靜謐峽灣倒映雪山。",
           linkText: "冰島東部官方旅遊網", linkUrl: "https://www.east.is/"
         },
         {
@@ -1627,7 +1682,7 @@
             { zh: "納馬菲亞爾地熱區", is: "Hverir", q: "Hverir Geothermal Area" }
           ],
           route: "歐洲最強水量黛提瀑布 → 克拉夫拉火山口湖 → 納馬菲亞爾沸騰硫磺泥漿池",
-          why: "《普羅米修斯》開場拍攝地，每秒數百立方公尺冰川水傾瀉而下；北部氣溫約 4°C–11°C 日夜溫差大，留意防風保暖。",
+          why: "《普羅米修斯》開場拍攝地，每秒數百立方公尺冰川水傾瀉而下；米湖區更是 NASA 登月訓練場。",
           linkText: "瓦特納冰川國家公園官網（北區）", linkUrl: "https://www.vatnajokulsthjodgardur.is/en"
         },
         {
@@ -1641,7 +1696,7 @@
             { zh: "米湖天然溫泉", is: "Jarðböðin við Mývatn", q: "Myvatn Nature Baths" }
           ],
           route: "黑色城堡熔岩迷宮 → 偽火山口群 → 米湖天然溫泉 → 木屋門口守候極光",
-          why: "水質與藍湖同樣富含矽泥但遊客不到三分之一，北部零光害環境，9月進入極光活躍季，推開木屋門就能等極光！",
+          why: "水質與藍湖同樣富含矽泥但遊客不到三分之一，北部零光害環境，推開木屋門就能等極光！",
           linkText: "米湖天然溫泉官方網站", linkUrl: "https://myvatnnaturebaths.is/"
         },
         {
@@ -1655,7 +1710,7 @@
             { zh: "埃亞峽灣觀鯨", is: "Eyjafjörður", q: "Akureyri Whale Watching" }
           ],
           route: "眾神瀑布 → 冰島第二大城阿庫雷里（愛心紅綠燈）→ 埃亞峽灣觀鯨船體驗",
-          why: "半圓形碧藍水幕優雅傾瀉；在北部之都出海賞鯨，9月中旬沿途更有機會巧遇冰島傳統秋季盛事「圈羊節 Réttir」看牧羊人趕羊下山！",
+          why: "半圓形碧藍水幕優雅傾瀉；在北部之都補給休整，出海近距離尋找座頭鯨躍出水面的瞬間。",
           linkText: "阿庫雷里官方旅遊網", linkUrl: "https://www.visitakureyri.is/en"
         },
         {
@@ -1668,7 +1723,7 @@
             { zh: "伊薩菲厄澤", is: "Ísafjörður", q: "Isafjordur Iceland" }
           ],
           route: "沿 68 及 61 號海岸公路進入西北峽灣 → 沿途觀察野生海豹 → 入住首府伊薩菲厄澤",
-          why: "僅約 10% 遊客踏足的原始秘境，沿途易見野生海豹；⚠️ 9月中下旬部分山區路段易受早雪影響，出發前務必先查 umferdin.is，若封路可靈活改走斯奈山連住2晚。",
+          why: "僅約 10% 遊客會踏足的原始秘境，公路緊貼深藍峽灣蜿蜒，沿途常有野生海豹在礁石上曬太陽。",
           linkText: "西北峽灣官方旅遊指南", linkUrl: "https://www.westfjords.is/"
         },
         {
@@ -1777,8 +1832,7 @@
           localStorage.setItem(STORAGE_KEY, JSON.stringify({
             slotId: currentSlotId,
             perspective: currentPerspective,
-            customPrice: inputVal,
-            selectedOption: currentOptionCard
+            customPrice: inputVal
           }));
         } catch (e) {}
       }
@@ -1892,6 +1946,7 @@
       }
       function skyDate(iso) { return iso.slice(2).replace(/-/g, ''); }
       function updateDatedLinks(slot) {
+        // Google q= natural-language search is ignored under hl=zh-TW; use tfs= links instead.
         const sky = (host, from) => 'https://www.' + host + '/transport/flights/' + from + '/kef/' +
           skyDate(slot.depart) + '/' + skyDate(slot.ret) + '/?adultsv2=1&cabinclass=economy&rtn=1';
         document.querySelectorAll('[data-flight="google-hkg"]').forEach(a => a.href = slot.googleHkg);
@@ -1940,17 +1995,13 @@
         }
       };
 
-      // Clicking the entire Option A / B / C card highlights its border and switches the breakdown panel
-      window.selectOptionCard = function (opt) {
-        if (!['A', 'B', 'C'].includes(opt)) return;
-        currentOptionCard = opt;
-
-        const highlightClasses = {
+      window.selectBudgetOption = function (opt) {
+        const cardHighlightMap = {
           A: 'option-card bg-white rounded-3xl shadow-md border-2 border-nordic-emerald flex flex-col justify-between overflow-hidden cursor-pointer',
           B: 'option-card bg-white rounded-3xl shadow-md border-2 border-nordic-teal flex flex-col justify-between overflow-hidden cursor-pointer',
           C: 'option-card bg-white rounded-3xl shadow-md border-2 border-nordic-clay flex flex-col justify-between overflow-hidden cursor-pointer'
         };
-        const inactiveClasses = {
+        const cardInactiveMap = {
           A: 'option-card bg-white rounded-3xl shadow-sm border border-slate-200 hover:border-nordic-emerald/60 flex flex-col justify-between overflow-hidden cursor-pointer',
           B: 'option-card bg-white rounded-3xl shadow-sm border border-slate-200 hover:border-nordic-teal/60 flex flex-col justify-between overflow-hidden cursor-pointer',
           C: 'option-card bg-white rounded-3xl shadow-sm border border-slate-200 hover:border-nordic-clay/60 flex flex-col justify-between overflow-hidden cursor-pointer'
@@ -1962,34 +2013,30 @@
           const tab = document.getElementById(`budget-tab-${key}`);
 
           if (card) {
-            card.className = key === opt ? highlightClasses[key] : inactiveClasses[key];
+            card.className = key === opt ? cardHighlightMap[key] : cardInactiveMap[key];
           }
           if (panel) {
             panel.classList.toggle('hidden', key !== opt);
           }
           if (tab) {
             if (key === opt) {
-              tab.className = key === 'A'
+              const activeClass = key === 'A'
                 ? 'px-3.5 py-2 rounded-lg text-xs font-bold bg-emerald-600 text-white shadow-xs transition cursor-pointer'
                 : key === 'B'
                 ? 'px-3.5 py-2 rounded-lg text-xs font-bold bg-nordic-teal text-white shadow-xs transition cursor-pointer'
                 : 'px-3.5 py-2 rounded-lg text-xs font-bold bg-nordic-clay text-white shadow-xs transition cursor-pointer';
+              tab.className = activeClass;
             } else {
               tab.className = 'px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-nordic-navy transition cursor-pointer';
             }
           }
         });
-
-        saveLocalState();
       };
 
       window.switchTab = function (tabId) {
         document.querySelectorAll('.tab-content').forEach(sec => sec.classList.add('hidden'));
         const target = document.getElementById('tab-' + tabId);
-        if (target) {
-          target.classList.remove('hidden');
-          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
+        if (target) { target.classList.remove('hidden'); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
 
         document.querySelectorAll('.tab-btn').forEach(btn => {
           if (btn.getAttribute('data-tab') === tabId) {
@@ -2008,6 +2055,7 @@
         grid.innerHTML = filtered.map(item => `
           <article class="bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-200 flex flex-col justify-between hover:shadow-md transition">
             <div>
+              <!-- Full 16:10 Landscape Aspect Ratio so photos are never sliced in half -->
               <div class="relative aspect-[16/10] w-full overflow-hidden bg-slate-200">
                 <img src="${item.img}" alt="${item.title}" loading="lazy"
                      onerror="this.src='https://placehold.co/900x562/0F172A/FFFFFF?text=${encodeURIComponent(item.day)}'"
@@ -2040,7 +2088,7 @@
                   <strong class="text-slate-800">路線：</strong>${item.route}
                 </p>
                 <div class="p-3 rounded-2xl bg-sky-50/70 border border-sky-100 text-xs text-slate-700">
-                  <strong class="text-nordic-teal"><i class="fa-solid fa-star mr-1"></i>氣候與行程重點：</strong>${item.why}
+                  <strong class="text-nordic-teal"><i class="fa-solid fa-star mr-1"></i>非去不可：</strong>${item.why}
                 </div>
               </div>
             </div>
@@ -2071,15 +2119,13 @@
       document.addEventListener('DOMContentLoaded', () => {
         renderItinerary('all');
 
+        // Restore saved state if available
         let restored = false;
         try {
           const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
           if (saved && flightSlots[saved.slotId]) {
             window.setPerspective(saved.perspective || 'HK', true);
             window.selectSlot(saved.slotId, true);
-            if (saved.selectedOption) {
-              window.selectOptionCard(saved.selectedOption);
-            }
             const inputEl = document.getElementById('custom-flight-input');
             if (saved.customPrice && inputEl) {
               inputEl.value = saved.customPrice;
@@ -2091,7 +2137,6 @@
 
         if (!restored) {
           window.selectSlot('slot-1');
-          window.selectOptionCard('A');
         }
       });
     })();
